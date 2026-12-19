@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "population": {
+    "parser": "historical",
+    "levels": [
+      3,
+      4,
+      5
+    ],
+    "repositories": [],
+    "sample_repos": null,
+    "seed": 2027,
+    "min_depth": 0,
+    "max_depth": null,
+    "categories": []
+  },
+  "files": {
+    "inputs.json": {
+      "bytes": 12604,
+      "sha256": "83d26f90c471216717ec4185d258f7bb297a05e5500cb1dac4d20ab8751fa662"
+    },
+    "dataset.json": {
+      "bytes": 448,
+      "sha256": "b579b43fc3ac305c8d4e872cd53b3be4a4f79d3f610a4501dd57af869021d42d"
+    },
+    "labels.json": {
+      "bytes": 1319,
+      "sha256": "f78153f009eac5a8c469e1eaacf459c0b3007d868620d8d1107d2e594e085722"
+    },
+    "index.json": {
+      "bytes": 7000,
+      "sha256": "2adb8660732d0549c22f55f8bf13d258057a9366638235f30f2f27c1baa05ffc"
+    },
+    "context.json": {
+      "bytes": 5566,
+      "sha256": "2dda342b52a6509f9be267d644cb1dc5cf5fd8510ad94785ce25b4078a580ad6"
+    },
+    "archive_index.json": {
+      "bytes": 105,
+      "sha256": "588eb2c43694c1f8b7a0763bffad2c9f948c13d60904cff676b7001b2023a830"
+    },
+    "archived_contexts.json": {
+      "bytes": 522,
+      "sha256": "7aeafa89add5728e06ea7c2f5664157cef5bc52458a3d7cc1c9c67f918c36884"
+    }
+  }
+}

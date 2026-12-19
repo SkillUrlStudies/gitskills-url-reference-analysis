@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+# the 26 GB dataset clone: never in git (see README > Inputs)
+data/raw/gitskills/
+# produced by running the pipeline
+data/derived/*
+!data/derived/.gitkeep
+results/*
+!results/.gitkeep
+# replication/: new runs, local inputs and the unlabelled text sample
+replication/inputs/
+replication/results/runs/
+replication/results/private/
+**/annotation.jsonl
+*.partial
+# crawler/: raw crawl results and derived comparison files
+crawler/1_crawler/data/
+crawler/2_rapidfuzz/comparison_results/
+crawler/3_model/classified_results.jsonl
+crawler/4_clustering/clustered_results.jsonl
+*.sqlite3
+*.rar

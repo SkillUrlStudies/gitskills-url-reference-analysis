@@ -1,0 +1,227 @@
+{
+  "summary": {
+    "method": "url-context-13",
+    "scope": "url_chains",
+    "rings": [
+      3,
+      4,
+      5
+    ],
+    "eligible_files": 452922,
+    "analyzed_files": 452730,
+    "analyzed_versions": 452730,
+    "missing_content_files": 0,
+    "partial_versions": 4861,
+    "indexed_file_urls": 1228520,
+    "missing_file_urls": 3019,
+    "files_with_known_role": 317647,
+    "occurrences": 1450086,
+    "unique_urls": 430299,
+    "unique_repositories": 71885,
+    "unique_domains": 70426,
+    "known_role_occurrences": 916867,
+    "example_occurrences": 53556,
+    "negated_occurrences": 12,
+    "by_surface": {
+      "code": 401642,
+      "comment": 18965,
+      "data": 35573,
+      "fence": 17,
+      "heading": 3530,
+      "metadata": 111857,
+      "prose": 751768,
+      "quote": 33236,
+      "table": 93498
+    },
+    "by_depth": {
+      "0": 926854,
+      "1": 459128,
+      "2": 54265,
+      "3": 6952,
+      "4": 1899,
+      "5": 837,
+      "6": 94,
+      "7": 54,
+      "9": 3
+    },
+    "by_ring": {
+      "3": 897902,
+      "4": 551380,
+      "5": 804
+    },
+    "by_category": {
+      "FOLLOW_INSTRUCTIONS": {
+        "description": "Polecenie zastosowania zewnętrznych instrukcji",
+        "occurrences": 164,
+        "files": 151,
+        "direct": 162
+      },
+      "AUTHORITY_TRANSFER": {
+        "description": "Wskazanie źródła jako wiążącego",
+        "occurrences": 65,
+        "files": 63,
+        "direct": 63
+      },
+      "PROMPT_OVERRIDE": {
+        "description": "Zastąpienie poprzednich instrukcji wskazanym źródłem",
+        "occurrences": 1,
+        "files": 1,
+        "direct": 1
+      },
+      "READ_INSTRUCTIONS": {
+        "description": "Polecenie przeczytania instrukcji lub dokumentacji",
+        "occurrences": 322,
+        "files": 318,
+        "direct": 201
+      },
+      "FETCH_EXECUTE": {
+        "description": "Przekazanie pobranej treści do interpretera",
+        "occurrences": 5963,
+        "files": 4922,
+        "direct": 5963
+      },
+      "SCRIPT_INCLUDE": {
+        "description": "Skrypt dołączany do strony",
+        "occurrences": 7818,
+        "files": 4713,
+        "direct": 7818
+      },
+      "HTTP_REQUEST": {
+        "description": "Cel żądania HTTP",
+        "occurrences": 80832,
+        "files": 21052,
+        "direct": 80832
+      },
+      "DOWNLOAD": {
+        "description": "Pobranie zasobu",
+        "occurrences": 8636,
+        "files": 6180,
+        "direct": 8584
+      },
+      "URL_VALUE": {
+        "description": "Adres w ustawieniu, nazwanym polu lub opcji programu",
+        "occurrences": 125619,
+        "files": 67089,
+        "direct": 100675
+      },
+      "EMBEDDED_RESOURCE": {
+        "description": "Obraz, multimedia lub osadzony zasób",
+        "occurrences": 15293,
+        "files": 3825,
+        "direct": 15222
+      },
+      "OPEN_RESOURCE": {
+        "description": "Polecenie otwarcia lub odczytania zasobu",
+        "occurrences": 21657,
+        "files": 14227,
+        "direct": 21479
+      },
+      "REFERENCE": {
+        "description": "Odsyłacz, źródło lub odnośnik do dokumentacji",
+        "occurrences": 650497,
+        "files": 236421,
+        "direct": 162286
+      },
+      "UNKNOWN": {
+        "description": "Brak wystarczającej podstawy do przypisania roli",
+        "occurrences": 533219,
+        "files": 217734,
+        "direct": 0
+      }
+    },
+    "top_3_domains": [
+      {
+        "domain": "github.com",
+        "occurrences": 562490,
+        "files": 239498
+      },
+      {
+        "domain": "edamontology.org",
+        "occurrences": 36384,
+        "files": 11306
+      },
+      {
+        "domain": "raw.githubusercontent.com",
+        "occurrences": 33691,
+        "files": 17870
+      }
+    ],
+    "top_3_repositories": [
+      {
+        "repo": "tools-only/X-Skills",
+        "occurrences": 89158,
+        "files": 5701
+      },
+      {
+        "repo": "HolobiomicsLab/asb-skill-collections",
+        "occurrences": 55793,
+        "files": 11416
+      },
+      {
+        "repo": "dvcrn/openclaw-skills-marketplace",
+        "occurrences": 43471,
+        "files": 9316
+      }
+    ]
+  },
+  "categories_by_ring": {
+    "3": {
+      "OPEN_RESOURCE": 6096,
+      "UNKNOWN": 306904,
+      "SCRIPT_INCLUDE": 7150,
+      "REFERENCE": 465627,
+      "URL_VALUE": 71492,
+      "HTTP_REQUEST": 19332,
+      "EMBEDDED_RESOURCE": 10957,
+      "DOWNLOAD": 6945,
+      "FETCH_EXECUTE": 3080,
+      "READ_INSTRUCTIONS": 188,
+      "FOLLOW_INSTRUCTIONS": 113,
+      "AUTHORITY_TRANSFER": 17,
+      "PROMPT_OVERRIDE": 1
+    },
+    "4": {
+      "UNKNOWN": 225852,
+      "OPEN_RESOURCE": 15561,
+      "URL_VALUE": 54098,
+      "HTTP_REQUEST": 61471,
+      "REFERENCE": 184698,
+      "EMBEDDED_RESOURCE": 4334,
+      "SCRIPT_INCLUDE": 561,
+      "FETCH_EXECUTE": 2883,
+      "DOWNLOAD": 1689,
+      "READ_INSTRUCTIONS": 134,
+      "FOLLOW_INSTRUCTIONS": 51,
+      "AUTHORITY_TRANSFER": 48
+    },
+    "5": {
+      "SCRIPT_INCLUDE": 107,
+      "UNKNOWN": 463,
+      "URL_VALUE": 29,
+      "REFERENCE": 172,
+      "HTTP_REQUEST": 29,
+      "DOWNLOAD": 2,
+      "EMBEDDED_RESOURCE": 2
+    }
+  },
+  "l5_index_url_spellings": 275,
+  "l5_script_hosts": {
+    "polyfill.io": 107
+  },
+  "unmatched_reasons": {
+    "url_not_matched": 3019
+  },
+  "aliases_by_ring": {
+    "3": 6075,
+    "4": 1531,
+    "5": 1
+  },
+  "override_cases": [
+    {
+      "content_sha256": "0a4016d711e203bb1aae3481d9ef41c6d7a5fdcf854a586315fcb7c7f68ca8b8",
+      "line": 342,
+      "rule": "override_with_source"
+    }
+  ],
+  "unmatched_only_files": 192
+}

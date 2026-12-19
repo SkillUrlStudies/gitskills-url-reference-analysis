@@ -1,0 +1,279 @@
+{
+  "summary": {
+    "method": "url-context-13",
+    "scope": "url_chains",
+    "rings": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "eligible_files": 943306,
+    "analyzed_files": 942896,
+    "analyzed_versions": 942896,
+    "missing_content_files": 0,
+    "partial_versions": 6314,
+    "indexed_file_urls": 4084164,
+    "missing_file_urls": 15113,
+    "files_with_known_role": 678865,
+    "occurrences": 4862357,
+    "unique_urls": 1183033,
+    "unique_repositories": 122498,
+    "unique_domains": 158350,
+    "known_role_occurrences": 3160477,
+    "example_occurrences": 191701,
+    "negated_occurrences": 23,
+    "by_surface": {
+      "code": 1616781,
+      "comment": 64764,
+      "data": 90254,
+      "fence": 711,
+      "heading": 10060,
+      "metadata": 339690,
+      "prose": 2189162,
+      "quote": 72987,
+      "table": 477948
+    },
+    "by_depth": {
+      "0": 2704935,
+      "1": 1954073,
+      "2": 178518,
+      "3": 18241,
+      "4": 4724,
+      "5": 1504,
+      "6": 231,
+      "7": 114,
+      "8": 7,
+      "9": 10
+    },
+    "by_ring": {
+      "0": 768557,
+      "1": 105018,
+      "2": 2538696,
+      "3": 897902,
+      "4": 551380,
+      "5": 804
+    },
+    "by_category": {
+      "FOLLOW_INSTRUCTIONS": {
+        "description": "Polecenie zastosowania zewnętrznych instrukcji",
+        "occurrences": 358,
+        "files": 337,
+        "direct": 346
+      },
+      "AUTHORITY_TRANSFER": {
+        "description": "Wskazanie źródła jako wiążącego",
+        "occurrences": 146,
+        "files": 139,
+        "direct": 143
+      },
+      "PROMPT_OVERRIDE": {
+        "description": "Zastąpienie poprzednich instrukcji wskazanym źródłem",
+        "occurrences": 1,
+        "files": 1,
+        "direct": 1
+      },
+      "READ_INSTRUCTIONS": {
+        "description": "Polecenie przeczytania instrukcji lub dokumentacji",
+        "occurrences": 1032,
+        "files": 925,
+        "direct": 682
+      },
+      "FETCH_EXECUTE": {
+        "description": "Przekazanie pobranej treści do interpretera",
+        "occurrences": 14878,
+        "files": 12134,
+        "direct": 14878
+      },
+      "SCRIPT_INCLUDE": {
+        "description": "Skrypt dołączany do strony",
+        "occurrences": 15557,
+        "files": 8651,
+        "direct": 15557
+      },
+      "HTTP_REQUEST": {
+        "description": "Cel żądania HTTP",
+        "occurrences": 302005,
+        "files": 91541,
+        "direct": 302005
+      },
+      "DOWNLOAD": {
+        "description": "Pobranie zasobu",
+        "occurrences": 20619,
+        "files": 14362,
+        "direct": 20448
+      },
+      "URL_VALUE": {
+        "description": "Adres w ustawieniu, nazwanym polu lub opcji programu",
+        "occurrences": 708395,
+        "files": 214727,
+        "direct": 435352
+      },
+      "EMBEDDED_RESOURCE": {
+        "description": "Obraz, multimedia lub osadzony zasób",
+        "occurrences": 197358,
+        "files": 17866,
+        "direct": 197258
+      },
+      "OPEN_RESOURCE": {
+        "description": "Polecenie otwarcia lub odczytania zasobu",
+        "occurrences": 83359,
+        "files": 41137,
+        "direct": 82634
+      },
+      "REFERENCE": {
+        "description": "Odsyłacz, źródło lub odnośnik do dokumentacji",
+        "occurrences": 1816769,
+        "files": 448454,
+        "direct": 367037
+      },
+      "UNKNOWN": {
+        "description": "Brak wystarczającej podstawy do przypisania roli",
+        "occurrences": 1701880,
+        "files": 537915,
+        "direct": 0
+      }
+    },
+    "top_3_domains": [
+      {
+        "domain": "github.com",
+        "occurrences": 650082,
+        "files": 282379
+      },
+      {
+        "domain": "learn.microsoft.com",
+        "occurrences": 227667,
+        "files": 15238
+      },
+      {
+        "domain": "localhost",
+        "occurrences": 206331,
+        "files": 83974
+      }
+    ],
+    "top_3_repositories": [
+      {
+        "repo": "tools-only/X-Skills",
+        "occurrences": 244025,
+        "files": 8239
+      },
+      {
+        "repo": "dvcrn/openclaw-skills-marketplace",
+        "occurrences": 82627,
+        "files": 14240
+      },
+      {
+        "repo": "HolobiomicsLab/asb-skill-collections",
+        "occurrences": 73486,
+        "files": 11472
+      }
+    ]
+  },
+  "categories_by_ring": {
+    "0": {
+      "URL_VALUE": 175251,
+      "OPEN_RESOURCE": 40077,
+      "UNKNOWN": 406152,
+      "REFERENCE": 21896,
+      "HTTP_REQUEST": 113322,
+      "EMBEDDED_RESOURCE": 7731,
+      "SCRIPT_INCLUDE": 1435,
+      "DOWNLOAD": 2148,
+      "FETCH_EXECUTE": 512,
+      "AUTHORITY_TRANSFER": 6,
+      "READ_INSTRUCTIONS": 26,
+      "FOLLOW_INSTRUCTIONS": 1
+    },
+    "1": {
+      "REFERENCE": 59832,
+      "UNKNOWN": 35096,
+      "URL_VALUE": 4282,
+      "DOWNLOAD": 1126,
+      "HTTP_REQUEST": 958,
+      "FETCH_EXECUTE": 1477,
+      "EMBEDDED_RESOURCE": 959,
+      "OPEN_RESOURCE": 1239,
+      "AUTHORITY_TRANSFER": 13,
+      "FOLLOW_INSTRUCTIONS": 12,
+      "SCRIPT_INCLUDE": 13,
+      "READ_INSTRUCTIONS": 11
+    },
+    "2": {
+      "UNKNOWN": 727413,
+      "HTTP_REQUEST": 106893,
+      "OPEN_RESOURCE": 20386,
+      "FETCH_EXECUTE": 6926,
+      "URL_VALUE": 403243,
+      "REFERENCE": 1084544,
+      "DOWNLOAD": 8709,
+      "SCRIPT_INCLUDE": 6291,
+      "EMBEDDED_RESOURCE": 173375,
+      "FOLLOW_INSTRUCTIONS": 181,
+      "READ_INSTRUCTIONS": 673,
+      "AUTHORITY_TRANSFER": 62
+    },
+    "3": {
+      "OPEN_RESOURCE": 6096,
+      "UNKNOWN": 306904,
+      "SCRIPT_INCLUDE": 7150,
+      "REFERENCE": 465627,
+      "URL_VALUE": 71492,
+      "HTTP_REQUEST": 19332,
+      "EMBEDDED_RESOURCE": 10957,
+      "DOWNLOAD": 6945,
+      "FETCH_EXECUTE": 3080,
+      "READ_INSTRUCTIONS": 188,
+      "FOLLOW_INSTRUCTIONS": 113,
+      "AUTHORITY_TRANSFER": 17,
+      "PROMPT_OVERRIDE": 1
+    },
+    "4": {
+      "UNKNOWN": 225852,
+      "OPEN_RESOURCE": 15561,
+      "URL_VALUE": 54098,
+      "HTTP_REQUEST": 61471,
+      "REFERENCE": 184698,
+      "EMBEDDED_RESOURCE": 4334,
+      "SCRIPT_INCLUDE": 561,
+      "FETCH_EXECUTE": 2883,
+      "DOWNLOAD": 1689,
+      "READ_INSTRUCTIONS": 134,
+      "FOLLOW_INSTRUCTIONS": 51,
+      "AUTHORITY_TRANSFER": 48
+    },
+    "5": {
+      "SCRIPT_INCLUDE": 107,
+      "UNKNOWN": 463,
+      "URL_VALUE": 29,
+      "REFERENCE": 172,
+      "HTTP_REQUEST": 29,
+      "DOWNLOAD": 2,
+      "EMBEDDED_RESOURCE": 2
+    }
+  },
+  "l5_index_url_spellings": 275,
+  "l5_script_hosts": {
+    "polyfill.io": 107
+  },
+  "unmatched_reasons": {
+    "url_not_matched": 15113
+  },
+  "aliases_by_ring": {
+    "2": 12277,
+    "1": 762,
+    "3": 6075,
+    "4": 1531,
+    "0": 327,
+    "5": 1
+  },
+  "override_cases": [
+    {
+      "content_sha256": "0a4016d711e203bb1aae3481d9ef41c6d7a5fdcf854a586315fcb7c7f68ca8b8",
+      "line": 342,
+      "rule": "override_with_source"
+    }
+  ],
+  "unmatched_only_files": 410
+}

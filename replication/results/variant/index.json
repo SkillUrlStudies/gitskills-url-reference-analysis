@@ -1,0 +1,292 @@
+{
+  "sources": {
+    "raw_artifacts": {
+      "rows": 3797117,
+      "repositories": 282200,
+      "dedup_primary_rows": 1877981
+    },
+    "raw_artifact_siblings": {
+      "rows": 7264865,
+      "repositories": 139247,
+      "entry_types": {
+        "file": 5858945,
+        "dir": 1405920
+      }
+    },
+    "valid_artifacts": {
+      "rows": 1877917,
+      "repositories": 242717
+    },
+    "valid_siblings": {
+      "rows": 3481634,
+      "repositories": 133683,
+      "distinct_files": 3481634
+    }
+  },
+  "scopes": [
+    {
+      "scope": "all",
+      "rows": 4081497,
+      "file_urls": 4081497,
+      "urls": 1187014,
+      "hosts": 158711,
+      "files": 943507,
+      "artifact_urls": 3714904,
+      "artifacts": 589026,
+      "repositories": 122533
+    },
+    {
+      "scope": "direct",
+      "rows": 2266192,
+      "file_urls": 2266192,
+      "urls": 702256,
+      "hosts": 109096,
+      "files": 515924,
+      "artifact_urls": 2266192,
+      "artifacts": 515924,
+      "repositories": 104857
+    },
+    {
+      "scope": "indirect",
+      "rows": 1815305,
+      "file_urls": 1815305,
+      "urls": 614799,
+      "hosts": 88016,
+      "files": 427583,
+      "artifact_urls": 1566665,
+      "artifacts": 158688,
+      "repositories": 55431
+    }
+  ],
+  "overlap": {
+    "urls": {
+      "direct_only": 572215,
+      "indirect_only": 484758,
+      "both": 130041
+    },
+    "hosts": {
+      "direct_only": 70695,
+      "indirect_only": 49615,
+      "both": 38401
+    },
+    "artifacts": {
+      "direct_only": 430338,
+      "indirect_only": 73102,
+      "both": 85586
+    },
+    "repositories": {
+      "direct_only": 67102,
+      "indirect_only": 17676,
+      "both": 37755
+    },
+    "artifact_urls": {
+      "direct_only": 2148239,
+      "indirect_only": 1448712,
+      "both": 117953
+    }
+  },
+  "by_depth": [
+    {
+      "depth": 0,
+      "file_urls": 2266192,
+      "urls": 702256,
+      "files": 515924,
+      "repositories": 104857,
+      "l3_urls": 156682,
+      "l4_urls": 113775,
+      "l5_urls": 94,
+      "unclassified_file_urls": 7809,
+      "file_urls_pct": 55.523549325161824,
+      "urls_pct": 59.161560015298896,
+      "files_pct": 9.626254139572513,
+      "repositories_pct": 43.20134147999522,
+      "artifact_urls_at_min_depth": 2266192
+    },
+    {
+      "depth": 1,
+      "file_urls": 1645470,
+      "urls": 552440,
+      "files": 383932,
+      "repositories": 54350,
+      "l3_urls": 108309,
+      "l4_urls": 62338,
+      "l5_urls": 186,
+      "unclassified_file_urls": 16542,
+      "file_urls_pct": 40.31535488081946,
+      "urls_pct": 46.54031039229529,
+      "files_pct": 7.1635105254152815,
+      "repositories_pct": 22.392333458307412,
+      "artifact_urls_at_min_depth": 1320567
+    },
+    {
+      "depth": 2,
+      "file_urls": 148289,
+      "urls": 80010,
+      "files": 38495,
+      "repositories": 8252,
+      "l3_urls": 17150,
+      "l4_urls": 10503,
+      "l5_urls": 8,
+      "unclassified_file_urls": 1922,
+      "file_urls_pct": 3.633201249443525,
+      "urls_pct": 6.740442825442665,
+      "files_pct": 0.7182504653841338,
+      "repositories_pct": 3.3998442630718078,
+      "artifact_urls_at_min_depth": 112354
+    },
+    {
+      "depth": 3,
+      "file_urls": 15956,
+      "urls": 11164,
+      "files": 3865,
+      "repositories": 1587,
+      "l3_urls": 3940,
+      "l4_urls": 1117,
+      "l5_urls": 0,
+      "unclassified_file_urls": 180,
+      "file_urls_pct": 0.3909349927244832,
+      "urls_pct": 0.9405112323864756,
+      "files_pct": 0.07211424986906552,
+      "repositories_pct": 0.6538478969334657,
+      "artifact_urls_at_min_depth": 11604
+    },
+    {
+      "depth": 4,
+      "file_urls": 4024,
+      "urls": 3263,
+      "files": 932,
+      "repositories": 397,
+      "l3_urls": 1394,
+      "l4_urls": 134,
+      "l5_urls": 0,
+      "unclassified_file_urls": 49,
+      "file_urls_pct": 0.09859127668108049,
+      "urls_pct": 0.2748914503114538,
+      "files_pct": 0.01738951639792214,
+      "repositories_pct": 0.16356497484725008,
+      "artifact_urls_at_min_depth": 3053
+    },
+    {
+      "depth": 5,
+      "file_urls": 1307,
+      "urls": 1060,
+      "files": 265,
+      "repositories": 113,
+      "l3_urls": 224,
+      "l4_urls": 420,
+      "l5_urls": 0,
+      "unclassified_file_urls": 11,
+      "file_urls_pct": 0.03202256426992351,
+      "urls_pct": 0.08929970497399357,
+      "files_pct": 0.004944444040181724,
+      "repositories_pct": 0.04655627747541375,
+      "artifact_urls_at_min_depth": 983
+    },
+    {
+      "depth": 6,
+      "file_urls": 169,
+      "urls": 137,
+      "files": 59,
+      "repositories": 35,
+      "l3_urls": 31,
+      "l4_urls": 21,
+      "l5_urls": 0,
+      "unclassified_file_urls": 0,
+      "file_urls_pct": 0.004140637614091104,
+      "urls_pct": 0.011541565642865206,
+      "files_pct": 0.0011008384844178177,
+      "repositories_pct": 0.014420085943712224,
+      "artifact_urls_at_min_depth": 102
+    },
+    {
+      "depth": 7,
+      "file_urls": 76,
+      "urls": 47,
+      "files": 25,
+      "repositories": 12,
+      "l3_urls": 5,
+      "l4_urls": 14,
+      "l5_urls": 0,
+      "unclassified_file_urls": 0,
+      "file_urls_pct": 0.001862061885626769,
+      "urls_pct": 0.0039595152205449975,
+      "files_pct": 0.00046645698492280414,
+      "repositories_pct": 0.00494402946641562,
+      "artifact_urls_at_min_depth": 41
+    },
+    {
+      "depth": 8,
+      "file_urls": 5,
+      "urls": 4,
+      "files": 5,
+      "repositories": 4,
+      "l3_urls": 0,
+      "l4_urls": 0,
+      "l5_urls": 0,
+      "unclassified_file_urls": 0,
+      "file_urls_pct": 0.00012250407142281374,
+      "urls_pct": 0.00033698001876978706,
+      "files_pct": 9.329139698456084e-05,
+      "repositories_pct": 0.00164800982213854,
+      "artifact_urls_at_min_depth": 1
+    },
+    {
+      "depth": 9,
+      "file_urls": 9,
+      "urls": 8,
+      "files": 5,
+      "repositories": 3,
+      "l3_urls": 2,
+      "l4_urls": 0,
+      "l5_urls": 0,
+      "unclassified_file_urls": 0,
+      "file_urls_pct": 0.00022050732856106472,
+      "urls_pct": 0.0006739600375395741,
+      "files_pct": 9.329139698456084e-05,
+      "repositories_pct": 0.001236007366603905,
+      "artifact_urls_at_min_depth": 7
+    }
+  ],
+  "depth_totals": {
+    "file_urls": 4081497,
+    "urls": 1187014,
+    "files": 943507,
+    "repositories": 122533,
+    "l3_urls": 256128,
+    "l4_urls": 171808,
+    "l5_urls": 274,
+    "unclassified_file_urls": 26513,
+    "file_urls_pct": 100.0,
+    "urls_pct": 100.0,
+    "files_pct": 17.60421721894241,
+    "repositories_pct": 50.48389688402543
+  },
+  "depth_denominators": {
+    "file_urls": 4081497,
+    "urls": 1187014,
+    "files": 5359551,
+    "repositories": 242717
+  },
+  "top_hosts": [
+    {
+      "host": "github.com",
+      "files": 282719
+    },
+    {
+      "host": "localhost",
+      "files": 84390
+    },
+    {
+      "host": "example.com",
+      "files": 61411
+    },
+    {
+      "host": "api.example.com",
+      "files": 24587
+    },
+    {
+      "host": "raw.githubusercontent.com",
+      "files": 23026
+    }
+  ]
+}

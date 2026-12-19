@@ -1,0 +1,98 @@
+{
+  "utc": "2026-12-14T21:57:42.815752+00:00",
+  "receipt_artifacts_before_compaction": {
+    "baseline": {
+      "inputs.json": true,
+      "dataset.json": true,
+      "chains.parquet": true,
+      "graph.json": true,
+      "labels.json": true,
+      "index.json": true,
+      "contexts.jsonl": true,
+      "unmatched.jsonl": true,
+      "selection.json": true,
+      "context.json": true,
+      "tables.json": true,
+      "facts.json": true,
+      "raport.md": true,
+      "intermediates.json": true,
+      "extras.json": true,
+      "annotation.jsonl": true,
+      "sample_design.json": true
+    },
+    "archived": {
+      "inputs.json": true,
+      "dataset.json": true,
+      "archive_index.json": true,
+      "labels.json": true,
+      "index.json": true,
+      "archived_contexts.json": true,
+      "context.json": true,
+      "tables.json": true,
+      "facts.json": true,
+      "raport.md": true,
+      "intermediates.json": true,
+      "audit.json": true
+    },
+    "variant": {
+      "inputs.json": true,
+      "dataset.json": true,
+      "chains.parquet": true,
+      "graph.json": true,
+      "labels.json": true,
+      "index.json": true
+    },
+    "synthetic": {
+      "inputs.json": true,
+      "dataset.json": true,
+      "chains.parquet": true,
+      "graph.json": true,
+      "labels.json": true,
+      "index.json": true,
+      "contexts.jsonl": true,
+      "unmatched.jsonl": true,
+      "selection.json": true,
+      "context.json": true,
+      "tables.json": true,
+      "facts.json": true,
+      "raport.md": true,
+      "intermediates.json": true,
+      "extras.json": true,
+      "annotation.jsonl": true,
+      "sample_design.json": true
+    },
+    "report": {
+      "tables.json": true,
+      "facts.json": true,
+      "raport.md": true,
+      "raport.tex": true,
+      "raport.pdf": true
+    }
+  },
+  "independent_builds_same_context_and_unmatched_bytes": true,
+  "independent_builds_same_stats_and_extensions": true,
+  "variant_two_equal_counts": true,
+  "sample_sha256_checks": {
+    "full": {
+      "annotation.jsonl": {
+        "bytes": 30381,
+        "sha256": "74f7a2e15819ef1562bb766e1b991a32366c0c21a04232c464d4c9449dc7e609"
+      },
+      "sample_design.json": {
+        "bytes": 9040,
+        "sha256": "bb3f3f0439c70c5f64c14b296734f77c418563cd26beb58ebd6c60e5a45142d0"
+      }
+    },
+    "baseline": {
+      "annotation.jsonl": {
+        "bytes": 30381,
+        "sha256": "74f7a2e15819ef1562bb766e1b991a32366c0c21a04232c464d4c9449dc7e609"
+      },
+      "sample_design.json": {
+        "bytes": 9040,
+        "sha256": "bb3f3f0439c70c5f64c14b296734f77c418563cd26beb58ebd6c60e5a45142d0"
+      }
+    }
+  },
+  "archive_and_baseline_tables_equal": true
+}

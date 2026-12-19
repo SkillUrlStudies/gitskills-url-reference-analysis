@@ -1,0 +1,201 @@
+{
+  "primary_exclusions": [
+    {
+      "sha_failed": 42,
+      "null_content": 0,
+      "too_short": 22
+    }
+  ],
+  "raw": [
+    {
+      "n": 3797117,
+      "exact_case": 3742828,
+      "case_insensitive": 3797117,
+      "sha_null": 0,
+      "primary_exact_case": 1842600
+    }
+  ],
+  "dedup": [
+    {
+      "groups_all": 1877981,
+      "groups_repeated": 388501,
+      "no_primary": 0,
+      "multiple_primary": 0,
+      "multi_repo": 306088,
+      "excluded_copies": 1919136
+    }
+  ],
+  "saved_index": [
+    {
+      "n": 4084164,
+      "markdown_delimiter": 33658,
+      "markdown_unique": 15826,
+      "invalid_chain": 0,
+      "repo_urls": 2933984
+    }
+  ],
+  "recheck": [
+    {
+      "n": 1877917,
+      "file_keys": 1877917,
+      "file_sha": 1877917,
+      "content_sha": 1877917,
+      "noncanonical": 35375,
+      "truncated": 252250,
+      "not_fetched": 1535,
+      "sha_status_2": 26804
+    }
+  ],
+  "raw_flags": [
+    {
+      "dedup_primary": 0,
+      "content_fetched": 0,
+      "content_sha_ok": null,
+      "n": 1916769
+    },
+    {
+      "dedup_primary": 0,
+      "content_fetched": 1,
+      "content_sha_ok": 1,
+      "n": 2344
+    },
+    {
+      "dedup_primary": 0,
+      "content_fetched": 1,
+      "content_sha_ok": 2,
+      "n": 4
+    },
+    {
+      "dedup_primary": 0,
+      "content_fetched": 1,
+      "content_sha_ok": null,
+      "n": 19
+    },
+    {
+      "dedup_primary": 1,
+      "content_fetched": 1,
+      "content_sha_ok": 0,
+      "n": 42
+    },
+    {
+      "dedup_primary": 1,
+      "content_fetched": 1,
+      "content_sha_ok": 1,
+      "n": 1851135
+    },
+    {
+      "dedup_primary": 1,
+      "content_fetched": 1,
+      "content_sha_ok": 2,
+      "n": 26804
+    }
+  ],
+  "sibling_sources": [
+    {
+      "with_siblings": 682957,
+      "non_primary_rows": 4828
+    }
+  ],
+  "different_locations": [
+    {
+      "different_sibling_keys": 150,
+      "affected_hashes": 63
+    }
+  ],
+  "json_db": [
+    {
+      "json_only": 0,
+      "db_only": 0
+    }
+  ],
+  "collisions": {
+    "total": 43,
+    "different_text": 42,
+    "different_urls": 14,
+    "index_equals_sibling": 43,
+    "index_equals_root": 29
+  },
+  "unmatched": {
+    "classes": {
+      "joined_markdown": 2989,
+      "same_label_and_target": 423,
+      "sibling_root_only": 30
+    },
+    "total": 3019,
+    "by_level": {
+      "3": 1570,
+      "4": 1449
+    },
+    "by_reason": {
+      "url_not_matched": 3019
+    },
+    "files": 1898
+  },
+  "runs": {
+    "combined": 804,
+    "standalone": 804,
+    "common": 804,
+    "combined_only": 0,
+    "standalone_only": 0,
+    "changed_fields": {
+      "flag_source": 702
+    },
+    "flag_changes": [
+      {
+        "standalone": "dns_cloudflare:host;dns_quad9:host",
+        "combined": "dns_cloudflare:host;dns_quad9:host;cert_pl:host;hagezi_tif:host",
+        "n": 2
+      },
+      {
+        "standalone": "dns_cloudflare:host;dns_quad9:host",
+        "combined": "dns_cloudflare:host;dns_quad9:host;hagezi_tif:host",
+        "n": 687
+      },
+      {
+        "standalone": "dns_cloudflare:host;dns_quad9:host;threatview:host",
+        "combined": "dns_cloudflare:host;dns_quad9:host;threatview:host;hagezi_tif:host",
+        "n": 10
+      },
+      {
+        "standalone": "gsb_v4_lookup:url;dns_cloudflare:host;dns_quad9:host;threatview:etld1",
+        "combined": "gsb_v4_lookup:url;dns_cloudflare:host;dns_quad9:host;threatview:etld1;hagezi_tif:host",
+        "n": 2
+      },
+      {
+        "standalone": "gsb_v4_lookup:url;threatview:host",
+        "combined": "gsb_v4_lookup:url;threatview:host;hagezi_tif:host",
+        "n": 1
+      }
+    ],
+    "primary": {
+      "method": "url-context-13",
+      "rings": [
+        3,
+        4,
+        5
+      ],
+      "scope": "url_chains",
+      "top_n": null,
+      "occurrences": 1450086
+    },
+    "control": {
+      "method": "url-context-13",
+      "rings": [
+        5
+      ],
+      "scope": "url_chains",
+      "top_n": 20,
+      "occurrences": 804
+    }
+  },
+  "artifact_checks": {
+    "run-hee5qqla/summary.json": true,
+    "run-hee5qqla/contexts.jsonl": true,
+    "run-hee5qqla/unmatched.jsonl": true,
+    "run-hee5qqla/review.jsonl": true,
+    "run-6v07cs7u/summary.json": true,
+    "run-6v07cs7u/contexts.jsonl": true,
+    "run-6v07cs7u/unmatched.jsonl": true,
+    "run-6v07cs7u/review.jsonl": true
+  }
+}

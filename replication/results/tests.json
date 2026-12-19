@@ -1,0 +1,32 @@
+{
+  "status": "verified",
+  "command": "python -B -m unittest discover -s tests -v",
+  "started_utc": "2026-12-14T21:58:48.508211+00:00",
+  "elapsed_s": 2.883,
+  "python": "3.13.14",
+  "tests_passed": 20,
+  "exit_code": 0,
+  "suite_sha256": "c3597994ed0797881ecdc317d006b62d1c25b53435687cfe2049b7e90dda23a7",
+  "names": [
+    "test_archived_recount_and_portable_equivalence",
+    "test_documented_rule_order_matches_executable_patterns",
+    "test_extension_conservation",
+    "test_all_thirteen",
+    "test_bibliography_false_positive_is_preserved",
+    "test_coordination_and_shell_precedence",
+    "test_markers_are_not_exclusions",
+    "test_bfs_shortcuts_ties_and_cycle",
+    "test_boundary_and_invalid_host",
+    "test_exact_spelling_deduplication",
+    "test_explicit_and_ambiguous_paths",
+    "test_markdown_parser_versions_and_positions",
+    "test_recover_only_permitted_aliases",
+    "test_demo_populations_and_reproducible_sample",
+    "test_filters_and_denominators",
+    "test_join_missing_duplicate_conflicting",
+    "test_no_matching_urls",
+    "test_regression_and_percentage_mutation",
+    "test_unrelated_output_is_protected",
+    "test_validation_detects_schema_population_and_checksum_changes"
+  ]
+}

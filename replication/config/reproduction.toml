@@ -1,0 +1,26 @@
+# Paths in this file are relative to this package directory (replication/). CLI paths use the caller's cwd.
+# Inputs
+dataset = "../data/raw/gitskills"                      # GitSkills clone, commit ebab1745 (data/artifacts, data/artifact_siblings)
+labels = "../data/derived/rings/url_rings.parquet"     # trust rings per (repo, url), produced by notebooks/02_trust_rings.ipynb
+# Output of `run_pipeline.py full` (chains.parquet, contexts.jsonl, tables.json, raport.md, ...)
+out = "../data/derived/replication"
+# Optional historical artifacts for the archive/audit modes and the row-level index comparison.
+# They are NOT produced by this repository; they come from the original 2026 team workspace
+# (available from the authors as "reference outputs"). Full and report modes do not need them.
+archive = "../data/derived/historical/intents/rings_3_4_5/run-hee5qqla"
+control = "../data/derived/historical/intents/ring_5/run-6v07cs7u"
+historical_index = "../data/derived/historical/work.duckdb"
+# Population. [3, 4, 5] is the historical baseline that `report` mode and the tests validate
+# against reference/intermediates; the L0-L5 tables of the write-up are produced with
+# `--levels 0 1 2 3 4 5` (see README and entrypoint.ipynb).
+levels = [3, 4, 5]
+repositories = []
+categories = []
+min_depth = 0
+# No upper depth bound or repository sample by default.
+seed = 2027
+sample_per_stratum = 3
+threads = 4
+workers = 4
+memory = "6GB"
+parser = "historical"

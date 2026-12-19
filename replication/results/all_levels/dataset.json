@@ -1,0 +1,24 @@
+{
+  "raw_artifacts": {
+    "rows": 3797117,
+    "repositories": 282200,
+    "dedup_primary_rows": 1877981
+  },
+  "raw_artifact_siblings": {
+    "rows": 7264865,
+    "repositories": 139247,
+    "entry_types": {
+      "dir": 1405920,
+      "file": 5858945
+    }
+  },
+  "valid_artifacts": {
+    "rows": 1877917,
+    "repositories": 242717
+  },
+  "valid_siblings": {
+    "rows": 3481634,
+    "repositories": 133683,
+    "distinct_files": 3481634
+  }
+}

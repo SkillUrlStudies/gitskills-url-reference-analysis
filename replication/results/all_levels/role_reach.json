@@ -1,0 +1,20 @@
+{
+  "occurrences": 504,
+  "linked_occurrences": 178,
+  "l0_l2_occurrences": 275,
+  "l3_l5_occurrences": 229,
+  "files": 476,
+  "repositories": 377,
+  "both_roles": 2,
+  "linked_only": 139,
+  "main_only": 232,
+  "both_locations": 6,
+  "l0_l2_only": 209,
+  "l3_l5_only": 153,
+  "both_level_groups": 15,
+  "source": {
+    "bytes": 3653729383,
+    "sha256": "b60d81e9f4ede700166361036083085a6b78fafcc6c245f4708e181a59aeb776"
+  },
+  "query_sha256": "7bd5f4de41a09aa0968fc04f0f122edd15ade9db2535b170edb253019073a0a7"
+}

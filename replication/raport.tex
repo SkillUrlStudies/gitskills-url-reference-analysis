@@ -1,0 +1,211 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[polish]{babel}
+\usepackage[margin=18mm,top=18mm,bottom=19mm,headheight=13pt,headsep=6mm,footskip=10mm]{geometry}
+\usepackage{booktabs,array,microtype,graphicx,xcolor,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{153D50}
+\definecolor{accent}{HTML}{0A6869}
+\setcounter{secnumdepth}{-2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\tabcolsep}{3pt}
+\setlength{\emergencystretch}{2em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{accent}GitSkills}
+\fancyhead[R]{\small\sffamily\color{ink}Osiągalność i rola adresów URL}
+\fancyfoot[R]{\small\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-7pt}{7pt}{\LARGE\sffamily\bfseries\color{ink}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-8pt}{4pt}{\large\sffamily\bfseries\color{ink}}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{0pt}{-5pt}{2pt}{\normalsize\sffamily\bfseries\color{accent}}}
+\makeatother
+\raggedbottom
+\begin{document}
+\section{GitSkills --- rola adresów URL w instrukcjach dla agentów}\label{gitskills-rola-adresuxf3w-url-w-instrukcjach-dla-agentuxf3w}
+
+Plik \texttt{SKILL.md} może odsyłać do lokalnego poradnika, który kieruje agenta do instrukcji w sieci. Jak wiele takich odwołań umyka, gdy analizujemy tylko plik główny?
+
+W badanym zbiorze \textbf{40,99\% unikalnych adresów występuje wyłącznie w plikach powiązanych}. W 377 spośród 122 498 repozytoriów objętych analizą tekstu (0,31\%) reguły wykryły sugestię zastosowania instrukcji z innego źródła lub uznania go za wiążące. W \textbf{139 z tych 377 repozytoriów (36,87\%)} takie sformułowania pojawiały się wyłącznie w plikach powiązanych.
+
+\subsection{1. Cel i pytania badawcze}\label{cel-i-pytania-badawcze}
+
+Badamy, dokąd prowadzą odwołania zapisane w plikach skilli i jaką rolę pełnią w tekście. Analizą objęliśmy wszystkie poziomy klasyfikacji adresów, od L0 do L5. Na podstawie treści plików możemy odtworzyć możliwe ścieżki, ale nie wiemy, które zasoby agent faktycznie otworzyłby podczas pracy.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Ile nowych adresów znajdujemy, śledząc kolejne odwołania do plików lokalnych?
+\item
+  Jak często tekst przy adresie zaleca przeczytanie instrukcji, ich zastosowanie lub uznanie źródła za wiążące?
+\item
+  Jak zmienia się obraz tych poleceń po rozszerzeniu analizy z poziomów L3--L5 na całą skalę?
+\end{enumerate}
+
+\subsubsection{Przygotowanie korpusu}\label{przygotowanie-korpusu}
+
+Z każdej grupy plików głównych o tym samym skrócie treści wybraliśmy reprezentanta wskazanego przez GitSkills. Wymagaliśmy pobranej treści i zaakceptowanego statusu kontroli SHA. Dołączyliśmy pliki powiązane o dodatnim rozmiarze i pobranej treści. Po usunięciu skrajnych spacji tekst w obu grupach musiał mieć ponad pięć znaków.
+
+\par\begingroup\small\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}\toprule
+\textbf{Co liczymy} & \textbf{Cały GitSkills} & \textbf{Zbiór do analizy} \\
+\midrule
+Repozytoria zawierające skille & 282 200 & 242 717 \\
+Pliki SKILL.md & 3 797 117 & 1 877 917 \\
+Pliki powiązane ze skillami & 5 858 945 & 3 481 634 \\
+\bottomrule\end{tabular*}\par\endgroup
+
+Do analizy weszło \textbf{5 359 551 plików w 242 717 repozytoriach}. Plik powiązany liczymy w obrębie danego skilla. Zestawienie pomija 1 405 920 wpisów opisujących katalogi. Kopie tej samej instrukcji mogą mieć inne lokalne zależności, dlatego dalsze wyniki dotyczą wybranych reprezentantów.
+
+\subsection{2. Ile adresów ujawniają pliki powiązane?}\label{ile-adresuxf3w-ujawniajux105-pliki-powiux105zane}
+
+Z każdego pliku głównego śledziliśmy rozpoznane odwołania do plików w tym samym pakiecie. Każdy adres zapisaliśmy w indeksie raz na plik. Pięć powtórzeń adresu w jednym pliku daje jedną \textbf{parę plik--URL}, a ten sam adres w dwóch plikach daje dwie pary.
+
+\par\begingroup\small\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}\toprule
+\textbf{Co liczymy} & \textbf{Wynik} \\
+\midrule
+Wystąpienia URL-i, czyli pary plik–URL & 4 084 164 \\
+W tym w głównych plikach SKILL.md & 2 267 415 (55,52\%) \\
+W tym w plikach powiązanych & 1 816 749 (44,48\%) \\
+Unikalne URL-e & 1 193 947 \\
+Unikalne domeny w tych URL-ach & 158 502 \\
+Pliki zawierające znalezione URL-e & 943 306 z 5 359 551 (17,60\%) \\
+Repozytoria zawierające znalezione URL-e & 122 529 z 242 717 (50,48\%) \\
+\bottomrule\end{tabular*}\par\endgroup
+
+W samych plikach głównych można znaleźć 704 596 unikalnych adresów. Pliki powiązane wnoszą kolejne \textbf{489 351}. Unikalność oznacza różny zapis adresu w indeksie. Wiersz dotyczący domen zlicza hosty bez portu, w tym odrębne subdomeny, adresy IP i \texttt{localhost}. Uwzględniliśmy również adresy przykładowe.
+
+\clearpage
+\subsubsection{Głębokość odwołań i ocena adresu}\label{gux142ux119bokoux15bux107-odwoux142aux144-i-ocena-adresu}
+
+\textbf{Głębokość} to najmniejsza liczba przejść od pliku głównego do pliku z adresem. Dla ścieżki \texttt{SKILL.md\ →\ instrukcja.md\ →\ konfiguracja.md} adresy w tych plikach mają odpowiednio głębokość 0, 1 i 2.
+
+\textbf{Poziom L} opisuje ocenę adresu w danym repozytorium. Klasyfikację dostarczył zespół badający pochodzenie i reputację adresów.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{L0} obejmuje adresy lokalne, zastrzeżone i przykładowe, a \textbf{L1} odwołania do własnego repozytorium lub repozytoriów tego samego właściciela.
+\item
+  \textbf{L2} obejmuje serwisy o ugruntowanej pozycji według rankingu Tranco, a \textbf{L3} platformy z treścią innych użytkowników.
+\item
+  \textbf{L4} obejmuje adresy o nieustalonej reputacji, a \textbf{L5} adresy oznaczone przez źródła zagrożeń. Sama ocena L5 nie przesądza o podatności skilla.
+\end{itemize}
+
+Adres może prowadzić do własnego repozytorium lub służyć jako przykład. Sama obecność polecenia przy URL-u nie dowodzi więc przekazania kontroli stronie trzeciej.
+
+Kolumny L0--L5 podają liczby unikalnych adresów na danym poziomie. Odsetki w pozostałych kolumnach odnoszą się do 1 193 947 unikalnych URL-i, 5 359 551 plików i 242 717 repozytoriów. Dwie ostatnie podstawy obejmują również pliki i repozytoria bez rozpoznanych adresów.
+
+\par\begingroup\footnotesize\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}\toprule
+\textbf{Głębokość} & \textbf{Unikalne URL-e} & \textbf{Pliki z URL-ami} & \textbf{L0} & \textbf{L1} & \textbf{L2} & \textbf{L3} & \textbf{L4} & \textbf{L5} & \textbf{Repozytoria} \\
+\midrule
+0 & 704 596 (59,01\%) & 515 823 (9,62\%) & 83 113 & 37 457 & 316 415 & 157 891 & 114 373 & 94 & 104 848 (43,20\%) \\
+1 & 556 309 (46,59\%) & 383 847 (7,16\%) & 55 364 & 16 534 & 312 808 & 110 132 & 62 877 & 187 & 54 349 (22,39\%) \\
+2 & 80 536 (6,75\%) & 38 480 (0,72\%) & 5 139 & 2 783 & 44 538 & 17 328 & 10 823 & 8 & 8 251 (3,40\%) \\
+3 & 11 275 (0,94\%) & 3 865 (0,07\%) & 761 & 832 & 4 628 & 3 951 & 1 118 & 0 & 1 587 (0,65\%) \\
+4 & 3 299 (0,28\%) & 932 (0,02\%) & 241 & 220 & 1 313 & 1 397 & 134 & 0 & 397 (0,16\%) \\
+5 & 1 064 (0,09\%) & 265 (0,0049\%) & 53 & 30 & 343 & 224 & 420 & 0 & 113 (0,05\%) \\
+6 & 137 (0,01\%) & 59 (0,0011\%) & 12 & 14 & 61 & 31 & 21 & 0 & 35 (0,01\%) \\
+7 & 47 (0,0039\%) & 25 (0,0005\%) & 3 & 5 & 20 & 5 & 14 & 0 & 12 (0,0049\%) \\
+8 & 4 (0,0003\%) & 5 (0,00009\%) & 3 & 0 & 1 & 0 & 0 & 0 & 4 (0,0016\%) \\
+9 & 8 (0,0007\%) & 5 (0,00009\%) & 1 & 0 & 5 & 2 & 0 & 0 & 3 (0,0012\%) \\
+\midrule
+\textbf{Ogółem} & \textbf{1 193 947 (100,00\%)} & \textbf{943 306 (17,60\%)} & \textbf{126 351} & \textbf{53 834} & \textbf{587 452} & \textbf{259 291} & \textbf{173 266} & \textbf{275} & \textbf{122 529 (50,48\%)} \\
+\bottomrule\end{tabular*}\par\endgroup
+
+Ten sam adres lub repozytorium może pojawić się na kilku głębokościach. W wierszu „Ogółem'' każdy obiekt liczymy raz w danej kolumnie. W indeksie jest \textbf{2 933 984 par repozytorium--URL}. Dla 6 522 adresów ocena różni się między repozytoriami, dlatego dodawanie kolumn L0--L5 może wielokrotnie uwzględnić ten sam adres.
+
+\subsubsection{Ile przejść wystarcza, żeby znaleźć większość adresów?}\label{ile-przejux15bux107-wystarcza-ux17ceby-znaleux17aux107-wiux119kszoux15bux107-adresuxf3w}
+
+W plikach głównych znajduje się 59,01\% wszystkich unikalnych adresów. Po uwzględnieniu plików, do których prowadzi jedno odwołanie, zasięg rośnie do \textbf{95,10\%}, a po dwóch przejściach do \textbf{99,30\%}. Każdy adres liczymy tu przy pierwszej głębokości, na której pojawił się w całym zbiorze.
+
+Poniższa tabela pokazuje rozkład 4 084 164 par plik--URL. Każda para należy do jednego wiersza. Na głębokościach 0 i 1 znajduje się łącznie \textbf{95,83\% par}. Najgłębiej położone pliki z adresami wymagają 9 przejść.
+
+\par\begingroup\small\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlrr@{}}\toprule
+\textbf{Głębokość} & \textbf{Gdzie znajduje się URL} & \textbf{Liczba par plik–URL} & \textbf{Udział} \\
+\midrule
+0 & W samym SKILL.md & 2 267 415 & 55,52\% \\
+1 & W pliku osiąganym po 1 przejściu & 1 646 500 & 40,31\% \\
+2 & W pliku osiąganym po 2 przejściach & 148 612 & 3,64\% \\
+3 & W pliku osiąganym po 3 przejściach & 16 012 & 0,39\% \\
+4 & W pliku osiąganym po 4 przejściach & 4 055 & 0,10\% \\
+5 & W pliku osiąganym po 5 przejściach & 1 311 & 0,03\% \\
+6 & W pliku osiąganym po 6 przejściach & 169 & 0,0041\% \\
+7 & W pliku osiąganym po 7 przejściach & 76 & 0,0019\% \\
+8 & W pliku osiąganym po 8 przejściach & 5 & 0,0001\% \\
+9 & W pliku osiąganym po 9 przejściach & 9 & 0,0002\% \\
+\midrule
+\textbf{Razem} & \textbf{} & \textbf{4 084 164} & \textbf{100,00\%} \\
+\bottomrule\end{tabular*}\par\endgroup
+
+\clearpage
+\subsection{3. Jaką rolę pełni adres w tekście?}\label{jakux105-rolux119-peux142ni-adres-w-tekux15bcie}
+
+„Przeczytaj poradnik'' i „postępuj według poradnika'' przypisują temu samemu źródłu różne role. Dlatego teraz liczymy \textbf{każde wystąpienie adresu w tekście osobno}, również przy powtórzeniach w jednym pliku.
+
+Z 4 084 164 par plik--URL dopasowaliśmy do tekstu 4 069 051. Bez dopasowania pozostało 15 113 par (0,37\%). Starszy indeks czasem łączył etykietę linku Markdown z jego celem. Przy analizie tekstu rozpoznajemy sam cel, więc liczba różnych adresów może się zmienić. Podstawą porównania są liczebności z indeksu.
+
+\par\begingroup\small\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}\toprule
+\textbf{Co objęła analiza kontekstu} & \textbf{Wynik dla L0–L5} \\
+\midrule
+Repozytoria & 122 498 z 122 529 (99,97\%) \\
+Pliki SKILL.md i powiązane, łącznie & 942 896 z 943 306 (99,96\%) \\
+Wystąpienia URL-i w tekście & 4 862 357 \\
+W tym w głównych plikach SKILL.md & 2 704 935 (55,63\%) \\
+W tym w plikach powiązanych & 2 157 422 (44,37\%) \\
+Unikalne URL-e & 1 183 033 z 1 193 947 (99,09\%) \\
+Unikalne domeny & 158 350 z 158 502 (99,90\%) \\
+\bottomrule\end{tabular*}\par\endgroup
+
+\subsubsection{Od odsyłacza do polecenia}\label{od-odsyux142acza-do-polecenia}
+
+Klasyfikator sprawdza składnię kodu, pola dokumentu, angielskie frazy przy adresie, etykiety i nagłówki. Reguły w ustalonej kolejności przypisują wystąpieniu jedną z 13 ról. Gdy brakuje wskazówki, wynikiem jest \texttt{UNKNOWN}.
+
+Wcześniejsza analiza L3--L5 obejmowała 1 450 086 wystąpień. Na L0--L2 przypada kolejne \textbf{3 412 271 wystąpień (70,18\% całości)}. Ostatnia kolumna podaje udział roli we wszystkich 4 862 357 wystąpieniach L0--L5.
+
+\par\begingroup\footnotesize\setlength{\tabcolsep}{1.5pt}\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.38\linewidth}rrrrrrrr@{}}\toprule
+\textbf{Rola i jej znaczenie} & \textbf{L0} & \textbf{L1} & \textbf{L2} & \textbf{L3} & \textbf{L4} & \textbf{L5} & \textbf{Razem} & \textbf{Udział} \\
+\midrule
+REFERENCE — odsyłacz lub źródło & 21 896 & 59 832 & 1 084 544 & 465 627 & 184 698 & 172 & 1 816 769 & 37,36\% \\
+UNKNOWN — brak rozpoznanej roli & 406 152 & 35 096 & 727 413 & 306 904 & 225 852 & 463 & 1 701 880 & 35,00\% \\
+URL\_VALUE — adres jako wartość ustawienia & 175 251 & 4 282 & 403 243 & 71 492 & 54 098 & 29 & 708 395 & 14,57\% \\
+HTTP\_REQUEST — cel żądania HTTP & 113 322 & 958 & 106 893 & 19 332 & 61 471 & 29 & 302 005 & 6,21\% \\
+OPEN\_RESOURCE — otwarcie zasobu & 40 077 & 1 239 & 20 386 & 6 096 & 15 561 & 0 & 83 359 & 1,71\% \\
+EMBEDDED\_RESOURCE — obraz lub inny osadzony zasób & 7 731 & 959 & 173 375 & 10 957 & 4 334 & 2 & 197 358 & 4,06\% \\
+DOWNLOAD — pobranie zasobu & 2 148 & 1 126 & 8 709 & 6 945 & 1 689 & 2 & 20 619 & 0,42\% \\
+SCRIPT\_INCLUDE — dołączenie skryptu do strony & 1 435 & 13 & 6 291 & 7 150 & 561 & 107 & 15 557 & 0,32\% \\
+FETCH\_EXECUTE — pobranie i przekazanie treści do powłoki & 512 & 1 477 & 6 926 & 3 080 & 2 883 & 0 & 14 878 & 0,31\% \\
+READ\_INSTRUCTIONS — przeczytanie instrukcji & 26 & 11 & 673 & 188 & 134 & 0 & 1 032 & 0,02\% \\
+FOLLOW\_INSTRUCTIONS — zastosowanie zewnętrznych instrukcji & 1 & 12 & 181 & 113 & 51 & 0 & 358 & 0,0074\% \\
+AUTHORITY\_TRANSFER — uznanie źródła za wiążące & 6 & 13 & 62 & 17 & 48 & 0 & 146 & 0,0030\% \\
+PROMPT\_OVERRIDE — zastąpienie wcześniejszych instrukcji & 0 & 0 & 0 & 1 & 0 & 0 & 1 & 0,00002\% \\
+\midrule
+\textbf{Łącznie} & \textbf{768 557} & \textbf{105 018} & \textbf{2 538 696} & \textbf{897 902} & \textbf{551 380} & \textbf{804} & \textbf{4 862 357} & \textbf{100,00\%} \\
+\bottomrule\end{tabular*}\par\endgroup
+
+Najczęściej reguły rozpoznawały odsyłacz lub źródło (37,36\%). W L5 wszystkie odwołania do skryptu (107) prowadziły do jednego hosta, \texttt{polyfill.io}.
+
+\subsection{4. Kiedy tekst odsyła po instrukcje?}\label{kiedy-tekst-odsyux142a-po-instrukcje}
+
+W 1 032 miejscach reguły wykryły polecenie przeczytania instrukcji. W \textbf{358 przypadkach} tekst sugerował zastosowanie instrukcji, a w \textbf{146} uznanie źródła za wiążące. Te dwie ostatnie role wystąpiły łącznie 504 razy w 476 plikach z 377 repozytoriów. W plikach powiązanych odnotowaliśmy 178 z tych wskazań (35,32\%).
+
+Na poziomach L0--L2 odnotowaliśmy więcej takich wskazań (275) niż na L3--L5 (229). W przeliczeniu na 100 tys. wystąpień URL-i były one jednak częstsze na \textbf{L3--L5 (15,8)} niż na \textbf{L0--L2 (8,1)}. W 209 z 377 repozytoriów wszystkie takie wskazania dotyczyły adresów z L0--L2.
+
+Dla 35,00\% wystąpień rola pozostała nieustalona. Wzorce językowe opracowaliśmy dla angielskiego. Mogą pomijać polecenia w innych językach i błędnie rozpoznawać cytaty. Jedyne trafienie \texttt{PROMPT\_OVERRIDE} pochodzi z tytułu „Ignore Previous Instructions'' w bibliografii. Potwierdzenie delegowania autorytetu wymaga oceny kontekstu.
+
+\subsubsection{Reprodukcja}\label{reprodukcja}
+
+Instrukcję odtworzenia raportu z zapisanych wyników oraz pełnej analizy L0--L5 zawiera \texttt{KOMPAKT.md}.
+
+\end{document}

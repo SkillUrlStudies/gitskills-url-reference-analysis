@@ -1,0 +1,59 @@
+{
+  "seed": 2027,
+  "cap": 3,
+  "roles": [
+    "FOLLOW_INSTRUCTIONS",
+    "AUTHORITY_TRANSFER",
+    "READ_INSTRUCTIONS",
+    "UNKNOWN",
+    "REFERENCE"
+  ],
+  "strata": [
+    {
+      "role": "AUTHORITY_TRANSFER",
+      "level": 4,
+      "location": "root",
+      "population": 1,
+      "selected": [
+        "1f1d67471ba111910fccf5d4b64b192e7ac9ae47f7a9f61bd6bb4871ed067b06"
+      ]
+    },
+    {
+      "role": "FOLLOW_INSTRUCTIONS",
+      "level": 3,
+      "location": "root",
+      "population": 1,
+      "selected": [
+        "997847af0f4f7caef94d7b427f23f18b00c6cf1cfcf4fcb13aabb3db413daa3c"
+      ]
+    },
+    {
+      "role": "READ_INSTRUCTIONS",
+      "level": 3,
+      "location": "root",
+      "population": 1,
+      "selected": [
+        "5e10dbce926a894127ca4289c63e66d51e8864726d3617c660f18811e63e5aa4"
+      ]
+    },
+    {
+      "role": "UNKNOWN",
+      "level": 3,
+      "location": "linked",
+      "population": 1,
+      "selected": [
+        "4132b922987b1e72524ddfa1c2e99be5948f15b5a3482913e9af57d2ca000d2c"
+      ]
+    },
+    {
+      "role": "UNKNOWN",
+      "level": 4,
+      "location": "linked",
+      "population": 2,
+      "selected": [
+        "0fa40212f8cec1b16a040c5a2311d30db7ac8a96a243456f36f50a95cbf5e6d6",
+        "6b701b1acbbf4fb20af333d79bf736077ccedf8e4a843925f06f144b1c05a08e"
+      ]
+    }
+  ]
+}
