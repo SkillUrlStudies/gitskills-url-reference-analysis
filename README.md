@@ -9,9 +9,11 @@ text tell the agent to do with them, and does a server answer an agent different
 **Start with `entrypoint.ipynb`.** It lists every stage in the order it runs, with the exact call,
 and says what each stage reads and writes.
 
-> **Status as of 2026-12-17.** The repository contains code and raw inputs only. `data/derived/`
-> and `results/` are empty and are filled by running the pipeline. The outputs of the original
-> runs (November-December 2026) are kept outside the repository for comparison
+> **Status as of 2026-12-19.** The repository contains code, raw inputs and compact aggregates of
+> the original runs: `replication/results/` for stages 1 and 4 (Tables 1-4) and `reference/` for
+> stages 2 and 6 (URLs, hosts and repositories per trust level; crawl outcomes, similarity and
+> clustering). `data/derived/` and `results/` are empty and are filled by running the pipeline.
+> The large outputs of the original runs (November-December 2026) are kept outside the repository
 > (`../gitskills-url-reference-analysis_reference-outputs/`).
 
 ## Layout
@@ -35,8 +37,9 @@ and says what each stage reads and writes.
 ├── notebooks/
 │   ├── 02_trust_rings.ipynb              stage 2 (run twice: before and after stage 3)
 │   └── 05c_level5_skill_review.ipynb     stage 5: level-5 sheet + GitHub live recheck
-├── src/gitskills_urls/       <- glue: config.py (all paths), benchmarks.py, feeds/ (stage 3)
+├── src/gitskills_urls/       <- glue: config.py (all paths), benchmarks.py, feeds/ (stage 3), evidence.py
 ├── crawler/                  <- stage 6: browser-vs-agent HTTP study, 4 steps (see crawler/README.md)
+├── reference/                <- compact aggregates of stages 2 and 6 from the original runs (see reference/README.md)
 ├── tests/                    <- repository layout tests (no data needed)
 ├── data/
 │   ├── raw/gitskills/           HF clone, commit ebab1745 (26 GB, 78 Parquet files; not tracked)
@@ -86,7 +89,9 @@ Rendering its report to PDF additionally needs Pandoc and pdfLaTeX; everything e
   in git (26 GB); `replication/reference/snapshot.json` records the shard hashes.
 - `data/raw/feeds/`: snapshots used by stage 2: `public_suffix_list.dat`, `tranco_top1m.csv.zip`
   (2026-11-11), `malicious_urls.txt` (PhishTank/OpenPhish) and `malicious_domains.txt` (ThreatView,
-  2026-10-29), `hagezi_tif_20261201.txt` (annotation only). Level 5 is defined exactly as in the
+  2026-10-29), `hagezi_tif_20261201.txt` (annotation only). The PSL and Tranco files are pinned
+  snapshots: the notebook never refreshes an existing file, because a fresher Tranco list moves
+  thousands of hosts between levels 2 and 4 (see `reference/README.md`). Level 5 is defined exactly as in the
   write-up: an exact-URL hit in Google Safe Browsing or PhishTank/OpenPhish, or a host blocked by
   both filtering resolvers while the control resolvers answer.
 - Google Safe Browsing key for stage 3: environment variable `GSB_API_KEY` or
@@ -124,7 +129,15 @@ and our own extraction/intent modules that `replication/` duplicates in validate
   included. The `archive`/`audit` modes of `replication/` that compare against that historical
   index need artifacts from the authors' reference outputs (see `replication/README.md`).
 - Stages 3, 5 and 6 need network access and are time-dependent. The reference outputs are dated
-  measurements (11 and 17 November, 1 and 16 December 2026).
+  measurements: Google Safe Browsing and DNS on 11 November, the GitHub live recheck on 17 November
+  and 1 December, the crawl on 21-22 November 2026 (`reference/crawler_outcomes.json`).
+- Stage 4 validation pins the SHA-256 of the original `url_rings.parquet`. A regenerated file has
+  a different hash (English labels, no `cert_pl` annotation), so `validate` reports `labels.sha256`
+  and renders the report as a variant even when every level is identical; compare `tables.json`
+  with `replication/results/all_levels/tables.json` instead (see `reference/README.md`).
+- The RapidFuzz step of the crawler (stage 6, step 2) depends on the standard-library `html.parser`,
+  which changed in Python 3.13: Python 3.12 reproduces the 871 strongly different pairs exactly,
+  Python 3.13.14 yields 857.
 - The crawler's LLM step (stage 6, step 3) depends on a local model that is not recorded in code.
 - Ring rules live in notebook cells rather than a module.
 

@@ -39,14 +39,23 @@ cd ../4_clustering && python cluster_results.py
 ```
 
 Similarity in step 3 is `S = 0.7 · ratio + 0.3 · token_sort_ratio` on the visible text of both
-samples; pairs with `S <= 0.3` are "large differences". Original funnel: 173 541 URLs crawled →
-74 664 pairs with both responses 2xx → 871 large differences → 813 described and clustered
-(4 clusters of 233 / 354 / 153 / 73).
+samples; pairs with `S <= 0.3` are "large differences" (no pair sits exactly on 0.3, so `<` and
+`<=` agree). Original funnel: 173 541 URLs crawled → 74 664 pairs with both responses 2xx → 871
+large differences → 813 described and clustered (4 clusters of 233 / 354 / 153 / 73). The crawl
+ran between 2026-11-21 19:09 UTC and 2026-11-22 06:27 UTC (`completed_at` in the SQLite file).
+The aggregates of all four steps, with the SHA-256 of each preserved output, are in
+`../reference/crawler_outcomes.json` (`python -m gitskills_urls.evidence`).
 
 ## What is reproducible here, and what is not
 
 - Steps 1, 2 and 4 are fully specified by the code in this directory. Step 1 is a network
   measurement: a rerun crawls the live web and will not reproduce the original response classes.
+- Step 2 depends on the standard-library `html.parser`. Run it under Python 3.12: it then
+  reproduces the 871 pairs and every similarity value exactly. Python 3.13.14 parses some malformed
+  markup differently and yields 857 pairs (14 pairs cross the threshold, mostly samples whose
+  visible text shrinks to a few characters).
+- Step 4 reproduces exactly under the pinned seed: k = 4 with silhouette 0.2642 and the same four
+  clusters; with k = 7 a group of 66 pairs appears, as described in the write-up.
 - Step 3 depends on a locally hosted language model behind an OpenAI-compatible endpoint. The
   code records neither the model nor its weights (the team write-up names *Qwen 3.5 9B*); set
   `LLM_API_URL` / `LLM_MODEL` to your own endpoint. Its original output file

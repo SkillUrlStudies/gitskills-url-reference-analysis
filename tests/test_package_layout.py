@@ -24,6 +24,7 @@ MODULES = [
     "gitskills_urls.feeds",
     "gitskills_urls.feeds.gsb_lookup",
     "gitskills_urls.feeds.dns_check",
+    "gitskills_urls.evidence",
     "gitskills_replication",
     "gitskills_replication.common",
     "gitskills_replication.dataset",
@@ -128,6 +129,21 @@ def test_notebooks_present_and_carry_provenance():
         nb = json.loads(p.read_text(encoding="utf-8"))
         first = nb["cells"][0]
         assert first["cell_type"] == "markdown" and "provenance" in first["metadata"].get("tags", [])
+
+
+def test_reference_aggregates_carry_the_write_up_numbers():
+    rings = json.loads((ROOT / "reference" / "rings_levels.json").read_text(encoding="utf-8"))
+    assert rings["pairs"] == 2933984 and rings["urls"] == 1193947 and rings["hosts"] == 158502
+    assert rings["by_level"]["5"] == {"pairs": 731, "urls": 275, "hosts": 61, "repositories": 181}
+    assert rings["by_level"]["4"]["urls"] + rings["by_level"]["5"]["urls"] == 173541
+    crawl = json.loads((ROOT / "reference" / "crawler_outcomes.json").read_text(encoding="utf-8"))
+    table = crawl["crawl"]["outcome_table"]
+    assert crawl["crawl"]["candidate_urls"] == 173541 == sum(r["urls"] for r in table.values())
+    assert table["skipped_before_request"]["urls"] == 3297
+    assert crawl["comparison"]["compared_pairs"] == 74664
+    assert crawl["comparison"]["similarity_at_or_below_threshold"] == 871
+    assert crawl["clustering"]["clustered_pairs"] == 813
+    assert crawl["clustering"]["cluster_sizes"] == [354, 233, 153, 73]
 
 
 def test_crawler_stages_present():

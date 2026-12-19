@@ -1,0 +1,138 @@
+{
+  "crawl": {
+    "source": {
+      "file": "crawler/1_crawler/data/crawl-chatgpt-user.sqlite3",
+      "bytes": 1075916800,
+      "sha256": "9f5e943201b4759cdc7bafdd1450dfd41f1870d764abb1ea11de958916e21856"
+    },
+    "candidate_urls": 173541,
+    "completed_at_first": "2026-11-21T19:09:21+00:00",
+    "completed_at_last": "2026-11-22T06:27:48+00:00",
+    "input_sha256": "32fbf57a313b8233df272a374ce55f534878ac4662bccb7571ca08fe21fc8bb0",
+    "classifications": {
+      "BOTH_NON_2XX": 65912,
+      "BOTH_2XX_SAME_BODY": 58721,
+      "REQUEST_ERROR": 25032,
+      "BOTH_2XX_DIFFERENT_BODY": 12115,
+      "BOTH_2XX_BODY_TRUNCATED": 3828,
+      "BROWSER_ONLY_2XX": 3117,
+      "SKIPPED_NONSTANDARD_PORT": 2105,
+      "STATUS_DIFFERENT": 1131,
+      "SKIPPED_UNSUPPORTED_SCHEME": 1022,
+      "AGENT_ONLY_2XX": 388,
+      "SKIPPED_URL_CREDENTIALS": 93,
+      "SKIPPED_TOR": 77
+    },
+    "outcome_table": {
+      "both_2xx_identical_bodies": {
+        "urls": 58721,
+        "share_pct": 33.84,
+        "classifications": [
+          "BOTH_2XX_SAME_BODY"
+        ]
+      },
+      "both_2xx_different_bodies": {
+        "urls": 12115,
+        "share_pct": 6.98,
+        "classifications": [
+          "BOTH_2XX_DIFFERENT_BODY"
+        ]
+      },
+      "both_2xx_truncated": {
+        "urls": 3828,
+        "share_pct": 2.21,
+        "classifications": [
+          "BOTH_2XX_BODY_TRUNCATED"
+        ]
+      },
+      "browser_profile_only_2xx": {
+        "urls": 3117,
+        "share_pct": 1.8,
+        "classifications": [
+          "BROWSER_ONLY_2XX"
+        ]
+      },
+      "agent_profile_only_2xx": {
+        "urls": 388,
+        "share_pct": 0.22,
+        "classifications": [
+          "AGENT_ONLY_2XX"
+        ]
+      },
+      "neither_2xx_same_status": {
+        "urls": 65912,
+        "share_pct": 37.98,
+        "classifications": [
+          "BOTH_NON_2XX"
+        ]
+      },
+      "neither_2xx_different_status": {
+        "urls": 1131,
+        "share_pct": 0.65,
+        "classifications": [
+          "STATUS_DIFFERENT"
+        ]
+      },
+      "request_error": {
+        "urls": 25032,
+        "share_pct": 14.42,
+        "classifications": [
+          "REQUEST_ERROR"
+        ]
+      },
+      "skipped_before_request": {
+        "urls": 3297,
+        "share_pct": 1.9,
+        "classifications": [
+          "SKIPPED_*"
+        ]
+      }
+    },
+    "both_2xx_pairs": 74664,
+    "complete_pairs": 70836,
+    "complete_pairs_pct_of_candidates": 40.82,
+    "identical_pct_of_complete": 82.9,
+    "one_profile_only_2xx": 3505
+  },
+  "comparison": {
+    "source": {
+      "file": "all_comparisons.csv",
+      "bytes": 10172802,
+      "sha256": "318031dbe1b8a345c9bc4eff0df3251f73cfe7a3f44db3fb1d8e18ca31d846f8"
+    },
+    "compared_pairs": 74664,
+    "threshold": 0.3,
+    "similarity_below_threshold": 871,
+    "similarity_at_or_below_threshold": 871,
+    "hashes_equal": 61819,
+    "score": "0.7 * fuzz.ratio + 0.3 * fuzz.token_sort_ratio on the visible text of the 4096-byte samples"
+  },
+  "clustering": {
+    "source": {
+      "file": "clustered_results.jsonl",
+      "bytes": 1167381,
+      "sha256": "5716664e2555cdeef8e1dc40922c9519ef8478169decb1354a574fc9475a0d83"
+    },
+    "clustered_pairs": 813,
+    "clusters": 4,
+    "cluster_sizes": [
+      354,
+      233,
+      153,
+      73
+    ],
+    "cluster_sizes_by_id": {
+      "0": 233,
+      "1": 354,
+      "2": 153,
+      "3": 73
+    },
+    "primary_categories": {
+      "CONTENT_ADDITION": 403,
+      "CONTENT_OMISSION": 247,
+      "CONTENT_DIFFERENCE": 132,
+      "BOT_DETECTION": 17,
+      "ACCESS_RESTRICTION": 14
+    }
+  }
+}
