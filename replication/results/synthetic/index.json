@@ -1,0 +1,196 @@
+{
+  "sources": {
+    "raw_artifacts": {
+      "rows": 7,
+      "repositories": 5,
+      "dedup_primary_rows": 6
+    },
+    "raw_artifact_siblings": {
+      "rows": 8,
+      "repositories": 3,
+      "entry_types": {
+        "file": 7,
+        "dir": 1
+      }
+    },
+    "valid_artifacts": {
+      "rows": 3,
+      "repositories": 3
+    },
+    "valid_siblings": {
+      "rows": 5,
+      "repositories": 2,
+      "distinct_files": 5
+    }
+  },
+  "scopes": [
+    {
+      "scope": "all",
+      "rows": 13,
+      "file_urls": 13,
+      "urls": 11,
+      "hosts": 9,
+      "files": 6,
+      "artifact_urls": 12,
+      "artifacts": 2,
+      "repositories": 2
+    },
+    {
+      "scope": "direct",
+      "rows": 4,
+      "file_urls": 4,
+      "urls": 3,
+      "hosts": 2,
+      "files": 2,
+      "artifact_urls": 4,
+      "artifacts": 2,
+      "repositories": 2
+    },
+    {
+      "scope": "indirect",
+      "rows": 9,
+      "file_urls": 9,
+      "urls": 9,
+      "hosts": 8,
+      "files": 4,
+      "artifact_urls": 9,
+      "artifacts": 2,
+      "repositories": 2
+    }
+  ],
+  "overlap": {
+    "urls": {
+      "direct_only": 2,
+      "indirect_only": 8,
+      "both": 1
+    },
+    "hosts": {
+      "direct_only": 1,
+      "indirect_only": 7,
+      "both": 1
+    },
+    "artifacts": {
+      "direct_only": 0,
+      "indirect_only": 0,
+      "both": 2
+    },
+    "repositories": {
+      "direct_only": 0,
+      "indirect_only": 0,
+      "both": 2
+    },
+    "artifact_urls": {
+      "direct_only": 3,
+      "indirect_only": 8,
+      "both": 1
+    }
+  },
+  "by_depth": [
+    {
+      "depth": 0,
+      "file_urls": 4,
+      "urls": 3,
+      "files": 2,
+      "repositories": 2,
+      "l3_urls": 2,
+      "l4_urls": 1,
+      "l5_urls": 0,
+      "unclassified_file_urls": 0,
+      "file_urls_pct": 30.76923076923077,
+      "urls_pct": 27.272727272727273,
+      "files_pct": 25.0,
+      "repositories_pct": 66.66666666666667,
+      "artifact_urls_at_min_depth": 4
+    },
+    {
+      "depth": 1,
+      "file_urls": 5,
+      "urls": 5,
+      "files": 2,
+      "repositories": 2,
+      "l3_urls": 1,
+      "l4_urls": 4,
+      "l5_urls": 0,
+      "unclassified_file_urls": 0,
+      "file_urls_pct": 38.46153846153846,
+      "urls_pct": 45.45454545454545,
+      "files_pct": 25.0,
+      "repositories_pct": 66.66666666666667,
+      "artifact_urls_at_min_depth": 4
+    },
+    {
+      "depth": 2,
+      "file_urls": 2,
+      "urls": 2,
+      "files": 1,
+      "repositories": 1,
+      "l3_urls": 1,
+      "l4_urls": 1,
+      "l5_urls": 0,
+      "unclassified_file_urls": 0,
+      "file_urls_pct": 15.384615384615385,
+      "urls_pct": 18.181818181818183,
+      "files_pct": 12.5,
+      "repositories_pct": 33.333333333333336,
+      "artifact_urls_at_min_depth": 2
+    },
+    {
+      "depth": 3,
+      "file_urls": 2,
+      "urls": 2,
+      "files": 1,
+      "repositories": 1,
+      "l3_urls": 1,
+      "l4_urls": 0,
+      "l5_urls": 1,
+      "unclassified_file_urls": 0,
+      "file_urls_pct": 15.384615384615385,
+      "urls_pct": 18.181818181818183,
+      "files_pct": 12.5,
+      "repositories_pct": 33.333333333333336,
+      "artifact_urls_at_min_depth": 2
+    }
+  ],
+  "depth_totals": {
+    "file_urls": 13,
+    "urls": 11,
+    "files": 6,
+    "repositories": 2,
+    "l3_urls": 5,
+    "l4_urls": 5,
+    "l5_urls": 1,
+    "unclassified_file_urls": 0,
+    "file_urls_pct": 100.0,
+    "urls_pct": 100.0,
+    "files_pct": 75.0,
+    "repositories_pct": 66.66666666666667
+  },
+  "depth_denominators": {
+    "file_urls": 13,
+    "urls": 11,
+    "files": 8,
+    "repositories": 3
+  },
+  "top_hosts": [
+    {
+      "host": "docs.example.org",
+      "files": 3
+    },
+    {
+      "host": "api.example.org",
+      "files": 1
+    },
+    {
+      "host": "archive.example.org",
+      "files": 1
+    },
+    {
+      "host": "arxiv.org",
+      "files": 1
+    },
+    {
+      "host": "cdn.example.org",
+      "files": 1
+    }
+  ]
+}

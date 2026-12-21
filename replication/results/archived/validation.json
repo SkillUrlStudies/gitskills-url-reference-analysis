@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-12-21T21:41:11.543007+00:00",
+  "finished_utc": "2026-12-21T21:41:11.545832+00:00",
+  "elapsed_s": 0.003,
+  "validator_sha256": "f06452966af19540984c37d6af5fa24e95a9106543113c47c416362e8d43aec0",
+  "mode": "report",
+  "status": "verified",
+  "comparison": "historical",
+  "cells_by_table": {
+    "T1": 12,
+    "T2": 16,
+    "T3": 84,
+    "T4": 48,
+    "T5": 16,
+    "T6": 90
+  },
+  "cells_checked": 266,
+  "record_files_checked": [
+    "contexts.jsonl",
+    "review.jsonl",
+    "summary.json",
+    "unmatched.jsonl"
+  ],
+  "issues": []
+}

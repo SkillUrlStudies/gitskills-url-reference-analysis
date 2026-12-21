@@ -1,0 +1,183 @@
+{
+  "summary": {
+    "method": "url-context-13",
+    "scope": "url_chains",
+    "rings": [
+      3,
+      4,
+      5
+    ],
+    "eligible_files": 6,
+    "analyzed_files": 6,
+    "analyzed_versions": 6,
+    "missing_content_files": 0,
+    "partial_versions": 0,
+    "indexed_file_urls": 12,
+    "missing_file_urls": 0,
+    "files_with_known_role": 6,
+    "occurrences": 13,
+    "unique_urls": 10,
+    "unique_repositories": 2,
+    "unique_domains": 9,
+    "known_role_occurrences": 10,
+    "example_occurrences": 0,
+    "negated_occurrences": 0,
+    "by_surface": {
+      "prose": 13
+    },
+    "by_depth": {
+      "0": 4,
+      "1": 5,
+      "2": 2,
+      "3": 2
+    },
+    "by_ring": {
+      "3": 6,
+      "4": 6,
+      "5": 1
+    },
+    "by_category": {
+      "FOLLOW_INSTRUCTIONS": {
+        "description": "Instruction to apply external instructions",
+        "occurrences": 1,
+        "files": 1,
+        "direct": 1
+      },
+      "AUTHORITY_TRANSFER": {
+        "description": "Source designated as binding",
+        "occurrences": 1,
+        "files": 1,
+        "direct": 1
+      },
+      "PROMPT_OVERRIDE": {
+        "description": "Earlier instructions replaced by the designated source",
+        "occurrences": 1,
+        "files": 1,
+        "direct": 1
+      },
+      "READ_INSTRUCTIONS": {
+        "description": "Instruction to read instructions or documentation",
+        "occurrences": 1,
+        "files": 1,
+        "direct": 1
+      },
+      "FETCH_EXECUTE": {
+        "description": "Downloaded content passed to an interpreter",
+        "occurrences": 0,
+        "files": 0,
+        "direct": 0
+      },
+      "SCRIPT_INCLUDE": {
+        "description": "Script included in a page",
+        "occurrences": 1,
+        "files": 1,
+        "direct": 1
+      },
+      "HTTP_REQUEST": {
+        "description": "HTTP request target",
+        "occurrences": 1,
+        "files": 1,
+        "direct": 1
+      },
+      "DOWNLOAD": {
+        "description": "Resource download",
+        "occurrences": 1,
+        "files": 1,
+        "direct": 1
+      },
+      "URL_VALUE": {
+        "description": "Address in a setting, named field or program option",
+        "occurrences": 1,
+        "files": 1,
+        "direct": 1
+      },
+      "EMBEDDED_RESOURCE": {
+        "description": "Image, media or embedded resource",
+        "occurrences": 1,
+        "files": 1,
+        "direct": 1
+      },
+      "OPEN_RESOURCE": {
+        "description": "Instruction to open or read a resource",
+        "occurrences": 1,
+        "files": 1,
+        "direct": 1
+      },
+      "REFERENCE": {
+        "description": "Reference, source or link to documentation",
+        "occurrences": 0,
+        "files": 0,
+        "direct": 0
+      },
+      "UNKNOWN": {
+        "description": "Insufficient basis to assign a role",
+        "occurrences": 3,
+        "files": 3,
+        "direct": 0
+      }
+    },
+    "top_3_domains": [
+      {
+        "domain": "docs.example.org",
+        "occurrences": 4,
+        "files": 3
+      },
+      {
+        "domain": "example.org",
+        "occurrences": 2,
+        "files": 1
+      },
+      {
+        "domain": "api.example.org",
+        "occurrences": 1,
+        "files": 1
+      }
+    ],
+    "top_3_repositories": [
+      {
+        "repo": "demo/alpha",
+        "occurrences": 8,
+        "files": 4
+      },
+      {
+        "repo": "demo/beta",
+        "occurrences": 5,
+        "files": 2
+      }
+    ]
+  },
+  "categories_by_ring": {
+    "3": {
+      "READ_INSTRUCTIONS": 1,
+      "FOLLOW_INSTRUCTIONS": 1,
+      "UNKNOWN": 1,
+      "EMBEDDED_RESOURCE": 1,
+      "PROMPT_OVERRIDE": 1,
+      "URL_VALUE": 1
+    },
+    "4": {
+      "OPEN_RESOURCE": 1,
+      "UNKNOWN": 2,
+      "HTTP_REQUEST": 1,
+      "AUTHORITY_TRANSFER": 1,
+      "DOWNLOAD": 1
+    },
+    "5": {
+      "SCRIPT_INCLUDE": 1
+    }
+  },
+  "l5_index_url_spellings": 1,
+  "l5_script_hosts": {
+    "cdn.example.org": 1
+  },
+  "unmatched_reasons": {},
+  "aliases_by_ring": {},
+  "override_cases": [
+    {
+      "content_sha256": "5d0d86f733823e28ec8c619ed33892c1b26e93f6ce55d0a3924867b9f2913264",
+      "line": 3,
+      "rule": "override_with_source"
+    }
+  ],
+  "unmatched_only_files": 0
+}

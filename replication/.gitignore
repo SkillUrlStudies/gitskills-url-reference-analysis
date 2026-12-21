@@ -1,0 +1,8 @@
+# New local runs can contain source text and sensitive URLs.
+.venv/
+__pycache__/
+inputs/
+results/runs/
+results/private/
+**/annotation.jsonl
+*.partial

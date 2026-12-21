@@ -1,0 +1,201 @@
+{
+  "captured_utc": "2026-12-14T21:25:03.838469+00:00",
+  "git_commit": null,
+  "git_status": "fatal: not a git repository (or any of the parent directories): .git",
+  "python": "3.13.14",
+  "duckdb": "2.0.0",
+  "files": {
+    "README.MD": {
+      "bytes": 16701,
+      "sha256": "3144fdae8abfe00535aa5ae4141683f56a82dc209e0a5f81308a8c5dee7b0e1b"
+    },
+    "db_dir/work.duckdb": {
+      "bytes": 427044864,
+      "sha256": "7296eea52bbf62bfda80e28c7944a4a10127f9266052c8b090f6f6515abea841"
+    },
+    "author_a/aggregates.json": {
+      "bytes": 18089,
+      "sha256": "3ff8d81858a322df660c195e35a7fe5f0c067d1493c79c74d4b8580897adb005"
+    },
+    "author_a/aggregate.py": {
+      "bytes": 8059,
+      "sha256": "4e9d34d90648681e849e363b21ab51d2e9cc2f00f0d3fe4bfc7259640baacb7a"
+    },
+    "author_a/report.md": {
+      "bytes": 9932,
+      "sha256": "c447cce074034ea051ecc11f577b00191d81f294fade0caae0601e7c6ff1d58f"
+    },
+    "author_a/summary.pdf": {
+      "bytes": 220271,
+      "sha256": "9bef5fe8660acaec35de590618f342e92a50148f604253d299138ebd2d93d8a0"
+    },
+    "author_a/summary.tex": {
+      "bytes": 17022,
+      "sha256": "40cb80ac8425dca056a591dced42b67f588d7b07c4f518660fe44c9295ca3ea8"
+    },
+    "intents_analysys/README.md": {
+      "bytes": 12487,
+      "sha256": "e918c0917b4efdee4c099a1b3b0a82d36a08a7c17eda1321d750655f91063736"
+    },
+    "intents_analysys/__init__.py": {
+      "bytes": 217,
+      "sha256": "8b828c92d15a650dc0e805fd7d36bbf7846894e55be5278c88d35db6ce3de020"
+    },
+    "intents_analysys/__main__.py": {
+      "bytes": 2243,
+      "sha256": "10135f3f0f8a9304e084888da64519f4cd54ed081758a2fff1999760ff3ee4c5"
+    },
+    "intents_analysys/passages.py": {
+      "bytes": 9102,
+      "sha256": "081bf5a3fcdb9440659621cbf7087eb675752e352ccd3f2bc521532dd199532b"
+    },
+    "intents_analysys/pipeline.py": {
+      "bytes": 8023,
+      "sha256": "9469a5c00756a352729479ee41e2f1881ba133f236ba35a5375e8bf2aae6f15d"
+    },
+    "intents_analysys/prepare_skill_scan.py": {
+      "bytes": 5849,
+      "sha256": "d0c95e6fd498e5a2850cd5ac4fadb07edfeecc920a9fbca5d11bd76c706ebc96"
+    },
+    "intents_analysys/report_method.py": {
+      "bytes": 9286,
+      "sha256": "a384e6fd40bf3eea9918b0ea8887d22949221593338e36288cb50ca79b4e0722"
+    },
+    "intents_analysys/reporting.py": {
+      "bytes": 9157,
+      "sha256": "d40566fd98e2b920da6d5d87dc4de5b05177d89996e8727c2df842f9374f401c"
+    },
+    "intents_analysys/sandbox.py": {
+      "bytes": 778,
+      "sha256": "de91a96e15f0a1ae4179a827ccdb9fb20554124088f45b8cfb0f1cc772ed7906"
+    },
+    "intents_analysys/sources.py": {
+      "bytes": 7767,
+      "sha256": "6c03b5c919c5bd6228fbbda42c1301980a224d2f34283bca33480eb127b7e386"
+    },
+    "intents_analysys/statistics.py": {
+      "bytes": 4390,
+      "sha256": "388777ee747b484873048831cf96d850c167733eef625e03c6681f8837eebd36"
+    },
+    "intents_analysys/url_rings_intents/README.md": {
+      "bytes": 306,
+      "sha256": "3b43ead02cf01ddfb045a8388f899bbf7d91b15847c77cb428f2c8ad918ec7c6"
+    },
+    "intents_analysys/url_rings_intents/__init__.py": {
+      "bytes": 225,
+      "sha256": "87961dea33cef612e361cc0677faf12288732cf7d449ebe3b582e4fdff827d9a"
+    },
+    "intents_analysys/url_rings_intents/__main__.py": {
+      "bytes": 67,
+      "sha256": "596ff438fe36df416311a91f25f91e99e0f9bab129f058e87fdbb10b66998f23"
+    },
+    "intents_analysys/url_rings_intents/results/ring_5/run-6v07cs7u/contexts.jsonl": {
+      "bytes": 687017,
+      "sha256": "070950fcb46ec2d6d4d92ba02911b8c6342b27ec364ebd1299b70cbe046bd51a"
+    },
+    "intents_analysys/url_rings_intents/results/ring_5/run-6v07cs7u/report.md": {
+      "bytes": 18587,
+      "sha256": "5dba67ef75ce4eb9062c7c6429bf79160dd1243b7e7717f360d736156254d603"
+    },
+    "intents_analysys/url_rings_intents/results/ring_5/run-6v07cs7u/review.jsonl": {
+      "bytes": 19283,
+      "sha256": "79bec0161dfe5e28a128bfc2950cb3dc5d867eed8f0684a0c249fe0cf80f3d9d"
+    },
+    "intents_analysys/url_rings_intents/results/ring_5/run-6v07cs7u/summary.json": {
+      "bytes": 6766,
+      "sha256": "ae200f7eb52093e5e1cadaf0237a5c35ff868f811d0483bb9cb933759cb37bca"
+    },
+    "intents_analysys/url_rings_intents/results/ring_5/run-6v07cs7u/unique_repos.json": {
+      "bytes": 16783,
+      "sha256": "357ede9b9706bacc90088c61d13fb54afe67d6813415afcd397d7ce443171ce3"
+    },
+    "intents_analysys/url_rings_intents/results/ring_5/run-6v07cs7u/unique_repos.txt": {
+      "bytes": 8093,
+      "sha256": "e797f9a2eccfd33ccc2e54f0f318d71c3d9425efeb615ad18ce162bdda6c54af"
+    },
+    "intents_analysys/url_rings_intents/results/ring_5/run-6v07cs7u/unique_repos_reviewer.txt": {
+      "bytes": 4414,
+      "sha256": "fde686edaa6cad4b34de4a6a9df87bc455e3ac18b672ac016e1218007a14deb6"
+    },
+    "intents_analysys/url_rings_intents/results/ring_5/run-6v07cs7u/unmatched.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "intents_analysys/url_rings_intents/results/rings_3_4_5/run-hee5qqla/contexts.jsonl": {
+      "bytes": 1120783472,
+      "sha256": "eec79faa70961bff9478ea66f839b12abd73da97eb5441ad7abdf8f225946e27"
+    },
+    "intents_analysys/url_rings_intents/results/rings_3_4_5/run-hee5qqla/report.md": {
+      "bytes": 20365,
+      "sha256": "c38ada9286e19cb76713377f81a3ff0e557abac5d1f89129a713399d64a1914a"
+    },
+    "intents_analysys/url_rings_intents/results/rings_3_4_5/run-hee5qqla/review.jsonl": {
+      "bytes": 35165,
+      "sha256": "ec02904b64378b23227f766a1fee94a6d2b58058065e15df00f9b4712c018c67"
+    },
+    "intents_analysys/url_rings_intents/results/rings_3_4_5/run-hee5qqla/summary.json": {
+      "bytes": 13454675,
+      "sha256": "0fc0867a431b21e044abf731b49300e37e43424aa8f7a6592d135cb29058154c"
+    },
+    "intents_analysys/url_rings_intents/results/rings_3_4_5/run-hee5qqla/unmatched.jsonl": {
+      "bytes": 1004920,
+      "sha256": "0443a4d35cef4dd685c1b9c1e288b9bd56669e5e4d8863c61d92fa3ef96ffd43"
+    },
+    "intents_analysys/usage.py": {
+      "bytes": 16274,
+      "sha256": "4d67616b50979f49442469ba1bcf7c9f18a0e368dbc348c877423192bd767634"
+    },
+    "loaders/__init__.py": {
+      "bytes": 77,
+      "sha256": "acdbdaba29ace3cc6e0982d6651647a975386a479abdd03438cc3de402473196"
+    },
+    "loaders/data_loader.py": {
+      "bytes": 11412,
+      "sha256": "6b524ced95c34c88816984be5d055f1afa15799b0a51f1100ead4b94e5e3c2e6"
+    },
+    "malicious_url_analysys_v2/url_rings.parquet": {
+      "bytes": 97997666,
+      "sha256": "caea56e62cc55d8e45fb8282b35c67214b307ab681091d08f69e41b93713b9bf"
+    },
+    "paths.py": {
+      "bytes": 587,
+      "sha256": "96914acd16772390611f974433600791dc3debd33f32b549d1517268c5fff0c8"
+    },
+    "requirements.txt": {
+      "bytes": 53,
+      "sha256": "279a75b32443ec536a9b77aa000d91bc775062ec3f67edf5d3946560ca15a736"
+    },
+    "url_helpers/__init__.py": {
+      "bytes": 363,
+      "sha256": "d8a7e2a84385f8af378df96be16719351830cae6078023f03b41374218fb34cf"
+    },
+    "url_helpers/url_chains.jsonl": {
+      "bytes": 1016682331,
+      "sha256": "016d832a012bd039c784497f37be403243f314b09d0b81d8c1c0748702fa0109"
+    },
+    "url_helpers/url_chains_creator.py": {
+      "bytes": 4054,
+      "sha256": "87fe25276fad973b107c4783e2783be4c155e20e34de034552fe47db4e31f6f7"
+    },
+    "url_helpers/url_chains_helper.py": {
+      "bytes": 6205,
+      "sha256": "bac14f5501beab61ef11f5d0d6cb37f95985208084cf5b06e2fd444e1c061664"
+    },
+    "url_helpers/url_extractor.py": {
+      "bytes": 5084,
+      "sha256": "2046c91b2e9ca2b6c0969cb9faa76e4b02377105ea1f90ca1449913e2927c8a1"
+    },
+    "__pycache__/url_extractor.cpython-313.pyc": {
+      "bytes": 5012,
+      "sha256": "a98b5c52f87923d3e0ab9ca772e5d2ffc96e53e4bc4022160e8f74aaaddc7d3a"
+    }
+  },
+  "dataset": {
+    "id": "mvaccargiu/gitskills",
+    "checkout_commit": "ebab17454a7c236f8f26b183567f1a126f42e3f8",
+    "parquet_manifest": "snapshot.json",
+    "manifest_sha256": "231d892747ca24d0e18d8ce1c5e5fcc5ea879e16ee82006e76e0a35a549d1714",
+    "notes": "All 78 observed Parquet files. Only artifacts and artifact_siblings feed the pipeline. Local checkout commit, not a claim about a pristine working tree."
+  },
+  "rendering": "author_a/report.md and author_a/aggregates.json identify the English rendering of the frozen L3-L5 report and aggregates kept under reference/ (re-rendered 2026-12-21 from the same numbers); the other entries fingerprint the original workspace files."
+}

@@ -1,0 +1,20 @@
+{
+  "started_utc": "2026-12-14T22:51:30.996184+00:00",
+  "finished_utc": "2026-12-14T22:51:31.004222+00:00",
+  "elapsed_s": 0.008,
+  "validator_sha256": "bf1c9c8ba5fdc5fa5032729274728ee70f65617652e37fee9340b10113f01e96",
+  "mode": "full",
+  "status": "verified",
+  "comparison": "internal + historical index and L3-L5 roles",
+  "cells_by_table": {
+    "T1": 12,
+    "T2": 16,
+    "T3": 120,
+    "T4": 48,
+    "T5": 16,
+    "T6": 135
+  },
+  "cells_checked": 347,
+  "record_files_checked": [],
+  "issues": []
+}

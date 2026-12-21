@@ -1,0 +1,962 @@
+{
+  "unit": "text occurrences except distinct counts and index coverage",
+  "levels": [
+    3,
+    4,
+    5
+  ],
+  "by_depth": {
+    "0": {
+      "occurrences": 926854,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 128,
+          "pct": 0.013810157802631267
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 48,
+          "pct": 0.005178809175986725
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 1,
+          "pct": 0.00010789185783305677
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 253,
+          "pct": 0.027296640031763363
+        },
+        "FETCH_EXECUTE": {
+          "n": 4508,
+          "pct": 0.48637649511141995
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 3271,
+          "pct": 0.3529142669719287
+        },
+        "HTTP_REQUEST": {
+          "n": 65817,
+          "pct": 7.101118406998298
+        },
+        "DOWNLOAD": {
+          "n": 6095,
+          "pct": 0.657600873492481
+        },
+        "URL_VALUE": {
+          "n": 65004,
+          "pct": 7.013402326580023
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 10484,
+          "pct": 1.1311382375217671
+        },
+        "OPEN_RESOURCE": {
+          "n": 17250,
+          "pct": 1.8611345476202292
+        },
+        "REFERENCE": {
+          "n": 412205,
+          "pct": 44.47356325807517
+        },
+        "UNKNOWN": {
+          "n": 341790,
+          "pct": 36.876358088760476
+        }
+      }
+    },
+    "1": {
+      "occurrences": 459128,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 29,
+          "pct": 0.006316321374431531
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 16,
+          "pct": 0.0034848669652036033
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 64,
+          "pct": 0.013939467860814413
+        },
+        "FETCH_EXECUTE": {
+          "n": 1332,
+          "pct": 0.2901151748532
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 4184,
+          "pct": 0.9112927114007423
+        },
+        "HTTP_REQUEST": {
+          "n": 14344,
+          "pct": 3.1241832343050304
+        },
+        "DOWNLOAD": {
+          "n": 2351,
+          "pct": 0.5120576396996045
+        },
+        "URL_VALUE": {
+          "n": 52434,
+          "pct": 11.420344653342859
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 4035,
+          "pct": 0.8788398877872837
+        },
+        "OPEN_RESOURCE": {
+          "n": 4201,
+          "pct": 0.9149953825512711
+        },
+        "REFERENCE": {
+          "n": 207587,
+          "pct": 45.213317419107526
+        },
+        "UNKNOWN": {
+          "n": 168551,
+          "pct": 36.711113240752034
+        }
+      }
+    },
+    "2": {
+      "occurrences": 54265,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 7,
+          "pct": 0.012899659080438589
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 1,
+          "pct": 0.0018428084400626554
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 3,
+          "pct": 0.005528425320187966
+        },
+        "FETCH_EXECUTE": {
+          "n": 102,
+          "pct": 0.18796646088639085
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 344,
+          "pct": 0.6339261033815535
+        },
+        "HTTP_REQUEST": {
+          "n": 549,
+          "pct": 1.011701833594398
+        },
+        "DOWNLOAD": {
+          "n": 169,
+          "pct": 0.3114346263705888
+        },
+        "URL_VALUE": {
+          "n": 5109,
+          "pct": 9.414908320280107
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 752,
+          "pct": 1.385791946927117
+        },
+        "OPEN_RESOURCE": {
+          "n": 182,
+          "pct": 0.3353911360914033
+        },
+        "REFERENCE": {
+          "n": 27768,
+          "pct": 51.17110476365982
+        },
+        "UNKNOWN": {
+          "n": 19279,
+          "pct": 35.527503915967934
+        }
+      }
+    },
+    "3": {
+      "occurrences": 6952,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 2,
+          "pct": 0.028768699654775604
+        },
+        "FETCH_EXECUTE": {
+          "n": 19,
+          "pct": 0.27330264672036825
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 18,
+          "pct": 0.25891829689298046
+        },
+        "HTTP_REQUEST": {
+          "n": 98,
+          "pct": 1.4096662830840045
+        },
+        "DOWNLOAD": {
+          "n": 17,
+          "pct": 0.24453394706559264
+        },
+        "URL_VALUE": {
+          "n": 1773,
+          "pct": 25.503452243958574
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 20,
+          "pct": 0.28768699654775604
+        },
+        "OPEN_RESOURCE": {
+          "n": 14,
+          "pct": 0.20138089758342922
+        },
+        "REFERENCE": {
+          "n": 2305,
+          "pct": 33.15592635212889
+        },
+        "UNKNOWN": {
+          "n": 2686,
+          "pct": 38.63636363636363
+        }
+      }
+    },
+    "4": {
+      "occurrences": 1899,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "FETCH_EXECUTE": {
+          "n": 2,
+          "pct": 0.105318588730911
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "HTTP_REQUEST": {
+          "n": 14,
+          "pct": 0.7372301211163771
+        },
+        "DOWNLOAD": {
+          "n": 4,
+          "pct": 0.210637177461822
+        },
+        "URL_VALUE": {
+          "n": 891,
+          "pct": 46.91943127962085
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "OPEN_RESOURCE": {
+          "n": 3,
+          "pct": 0.1579778830963665
+        },
+        "REFERENCE": {
+          "n": 404,
+          "pct": 21.274354923644022
+        },
+        "UNKNOWN": {
+          "n": 581,
+          "pct": 30.59505002632965
+        }
+      }
+    },
+    "5": {
+      "occurrences": 837,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "FETCH_EXECUTE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 1,
+          "pct": 0.11947431302270012
+        },
+        "HTTP_REQUEST": {
+          "n": 10,
+          "pct": 1.1947431302270013
+        },
+        "DOWNLOAD": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "URL_VALUE": {
+          "n": 378,
+          "pct": 45.16129032258065
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 2,
+          "pct": 0.23894862604540024
+        },
+        "OPEN_RESOURCE": {
+          "n": 5,
+          "pct": 0.5973715651135006
+        },
+        "REFERENCE": {
+          "n": 206,
+          "pct": 24.611708482676224
+        },
+        "UNKNOWN": {
+          "n": 235,
+          "pct": 28.076463560334528
+        }
+      }
+    },
+    "6": {
+      "occurrences": 94,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "FETCH_EXECUTE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "HTTP_REQUEST": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "DOWNLOAD": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "URL_VALUE": {
+          "n": 18,
+          "pct": 19.148936170212767
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "OPEN_RESOURCE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "REFERENCE": {
+          "n": 19,
+          "pct": 20.21276595744681
+        },
+        "UNKNOWN": {
+          "n": 57,
+          "pct": 60.638297872340424
+        }
+      }
+    },
+    "7": {
+      "occurrences": 54,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "FETCH_EXECUTE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "HTTP_REQUEST": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "DOWNLOAD": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "URL_VALUE": {
+          "n": 12,
+          "pct": 22.22222222222222
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "OPEN_RESOURCE": {
+          "n": 2,
+          "pct": 3.7037037037037037
+        },
+        "REFERENCE": {
+          "n": 2,
+          "pct": 3.7037037037037037
+        },
+        "UNKNOWN": {
+          "n": 38,
+          "pct": 70.37037037037037
+        }
+      }
+    },
+    "8": {
+      "occurrences": 0,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 0,
+          "pct": null
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 0,
+          "pct": null
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 0,
+          "pct": null
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 0,
+          "pct": null
+        },
+        "FETCH_EXECUTE": {
+          "n": 0,
+          "pct": null
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 0,
+          "pct": null
+        },
+        "HTTP_REQUEST": {
+          "n": 0,
+          "pct": null
+        },
+        "DOWNLOAD": {
+          "n": 0,
+          "pct": null
+        },
+        "URL_VALUE": {
+          "n": 0,
+          "pct": null
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 0,
+          "pct": null
+        },
+        "OPEN_RESOURCE": {
+          "n": 0,
+          "pct": null
+        },
+        "REFERENCE": {
+          "n": 0,
+          "pct": null
+        },
+        "UNKNOWN": {
+          "n": 0,
+          "pct": null
+        }
+      }
+    },
+    "9": {
+      "occurrences": 3,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "FETCH_EXECUTE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "HTTP_REQUEST": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "DOWNLOAD": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "URL_VALUE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "OPEN_RESOURCE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "REFERENCE": {
+          "n": 1,
+          "pct": 33.333333333333336
+        },
+        "UNKNOWN": {
+          "n": 2,
+          "pct": 66.66666666666667
+        }
+      }
+    }
+  },
+  "by_level": {
+    "3": {
+      "occurrences": 897902,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 113,
+          "pct": 0.01258489233791661
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 17,
+          "pct": 0.001893302387120198
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 1,
+          "pct": 0.00011137072865412929
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 188,
+          "pct": 0.02093769698697631
+        },
+        "FETCH_EXECUTE": {
+          "n": 3080,
+          "pct": 0.3430218442547182
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 7150,
+          "pct": 0.7963007098770244
+        },
+        "HTTP_REQUEST": {
+          "n": 19332,
+          "pct": 2.1530189263416273
+        },
+        "DOWNLOAD": {
+          "n": 6945,
+          "pct": 0.7734697105029279
+        },
+        "URL_VALUE": {
+          "n": 71492,
+          "pct": 7.962116132941011
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 10957,
+          "pct": 1.2202890738632945
+        },
+        "OPEN_RESOURCE": {
+          "n": 6096,
+          "pct": 0.6789159618755721
+        },
+        "REFERENCE": {
+          "n": 465627,
+          "pct": 51.85721827103626
+        },
+        "UNKNOWN": {
+          "n": 306904,
+          "pct": 34.1801221068669
+        }
+      }
+    },
+    "4": {
+      "occurrences": 551380,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 51,
+          "pct": 0.00924951938771809
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 48,
+          "pct": 0.008705430011969967
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 134,
+          "pct": 0.024302658783416156
+        },
+        "FETCH_EXECUTE": {
+          "n": 2883,
+          "pct": 0.5228698900939461
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 561,
+          "pct": 0.10174471326489898
+        },
+        "HTTP_REQUEST": {
+          "n": 61471,
+          "pct": 11.148572672204287
+        },
+        "DOWNLOAD": {
+          "n": 1689,
+          "pct": 0.3063223185461932
+        },
+        "URL_VALUE": {
+          "n": 54098,
+          "pct": 9.81138234974065
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 4334,
+          "pct": 0.7860277848307882
+        },
+        "OPEN_RESOURCE": {
+          "n": 15561,
+          "pct": 2.8221915920055136
+        },
+        "REFERENCE": {
+          "n": 184698,
+          "pct": 33.49740650730893
+        },
+        "UNKNOWN": {
+          "n": 225852,
+          "pct": 40.96122456382168
+        }
+      }
+    },
+    "5": {
+      "occurrences": 804,
+      "roles": {
+        "FOLLOW_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "AUTHORITY_TRANSFER": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "PROMPT_OVERRIDE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "READ_INSTRUCTIONS": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "FETCH_EXECUTE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "SCRIPT_INCLUDE": {
+          "n": 107,
+          "pct": 13.308457711442786
+        },
+        "HTTP_REQUEST": {
+          "n": 29,
+          "pct": 3.6069651741293534
+        },
+        "DOWNLOAD": {
+          "n": 2,
+          "pct": 0.24875621890547264
+        },
+        "URL_VALUE": {
+          "n": 29,
+          "pct": 3.6069651741293534
+        },
+        "EMBEDDED_RESOURCE": {
+          "n": 2,
+          "pct": 0.24875621890547264
+        },
+        "OPEN_RESOURCE": {
+          "n": 0,
+          "pct": 0.0
+        },
+        "REFERENCE": {
+          "n": 172,
+          "pct": 21.393034825870647
+        },
+        "UNKNOWN": {
+          "n": 463,
+          "pct": 57.58706467661692
+        }
+      }
+    }
+  },
+  "role_reach": {
+    "FOLLOW_INSTRUCTIONS": {
+      "urls": 82,
+      "files": 151,
+      "repositories": 116
+    },
+    "AUTHORITY_TRANSFER": {
+      "urls": 47,
+      "files": 63,
+      "repositories": 52
+    },
+    "PROMPT_OVERRIDE": {
+      "urls": 1,
+      "files": 1,
+      "repositories": 1
+    },
+    "READ_INSTRUCTIONS": {
+      "urls": 95,
+      "files": 318,
+      "repositories": 203
+    },
+    "FETCH_EXECUTE": {
+      "urls": 1496,
+      "files": 4922,
+      "repositories": 2243
+    },
+    "SCRIPT_INCLUDE": {
+      "urls": 1592,
+      "files": 4713,
+      "repositories": 2574
+    },
+    "HTTP_REQUEST": {
+      "urls": 30960,
+      "files": 21052,
+      "repositories": 6777
+    },
+    "DOWNLOAD": {
+      "urls": 3771,
+      "files": 6180,
+      "repositories": 2602
+    },
+    "URL_VALUE": {
+      "urls": 57615,
+      "files": 67089,
+      "repositories": 18272
+    },
+    "EMBEDDED_RESOURCE": {
+      "urls": 8558,
+      "files": 3825,
+      "repositories": 1578
+    },
+    "OPEN_RESOURCE": {
+      "urls": 3958,
+      "files": 14227,
+      "repositories": 4347
+    },
+    "REFERENCE": {
+      "urls": 214475,
+      "files": 236421,
+      "repositories": 40840
+    },
+    "UNKNOWN": {
+      "urls": 158657,
+      "files": 217734,
+      "repositories": 48859
+    }
+  },
+  "repository_concentration": {
+    "distinct": 71885,
+    "total": 1450086,
+    "top_shares": [
+      {
+        "k": 1,
+        "n": 89158,
+        "pct": 6.148462918751026
+      },
+      {
+        "k": 5,
+        "n": 241047,
+        "pct": 16.62294512187553
+      },
+      {
+        "k": 10,
+        "n": 314227,
+        "pct": 21.669542358177377
+      },
+      {
+        "k": 100,
+        "n": 530250,
+        "pct": 36.56679672791821
+      }
+    ]
+  },
+  "host_concentration": {
+    "distinct": 70426,
+    "total": 1450086,
+    "top_shares": [
+      {
+        "k": 1,
+        "n": 562490,
+        "pct": 38.79011313811733
+      },
+      {
+        "k": 5,
+        "n": 684000,
+        "pct": 47.16961614690439
+      },
+      {
+        "k": 10,
+        "n": 755258,
+        "pct": 52.08366952029052
+      },
+      {
+        "k": 100,
+        "n": 947887,
+        "pct": 65.36764026409467
+      }
+    ]
+  },
+  "cumulative": [
+    {
+      "depth": 0,
+      "new_urls": 704596,
+      "cumulative_urls": 704596,
+      "cumulative_pct": 59.0140098346074
+    },
+    {
+      "depth": 1,
+      "new_urls": 430863,
+      "cumulative_urls": 1135459,
+      "cumulative_pct": 95.10129009076617
+    },
+    {
+      "depth": 2,
+      "new_urls": 50122,
+      "cumulative_urls": 1185581,
+      "cumulative_pct": 99.29929888010105
+    },
+    {
+      "depth": 3,
+      "new_urls": 5875,
+      "cumulative_urls": 1191456,
+      "cumulative_pct": 99.79136427328851
+    },
+    {
+      "depth": 4,
+      "new_urls": 1835,
+      "cumulative_urls": 1193291,
+      "cumulative_pct": 99.94505618758622
+    },
+    {
+      "depth": 5,
+      "new_urls": 602,
+      "cumulative_urls": 1193893,
+      "cumulative_pct": 99.99547718617326
+    },
+    {
+      "depth": 6,
+      "new_urls": 41,
+      "cumulative_urls": 1193934,
+      "cumulative_pct": 99.99891117444912
+    },
+    {
+      "depth": 7,
+      "new_urls": 12,
+      "cumulative_urls": 1193946,
+      "cumulative_pct": 99.9999162441884
+    },
+    {
+      "depth": 8,
+      "new_urls": 0,
+      "cumulative_urls": 1193946,
+      "cumulative_pct": 99.9999162441884
+    },
+    {
+      "depth": 9,
+      "new_urls": 1,
+      "cumulative_urls": 1193947,
+      "cumulative_pct": 100.0
+    }
+  ],
+  "linked_only": [
+    {
+      "level": 3,
+      "urls": 259291,
+      "indirect_only_in_group": 101400,
+      "indirect_only_in_index": 101211
+    },
+    {
+      "level": 4,
+      "urls": 173266,
+      "indirect_only_in_group": 58893,
+      "indirect_only_in_index": 58893
+    },
+    {
+      "level": 5,
+      "urls": 275,
+      "indirect_only_in_group": 181,
+      "indirect_only_in_index": 181
+    },
+    {
+      "level": null,
+      "urls": 432832,
+      "indirect_only_in_group": 160474,
+      "indirect_only_in_index": 160285
+    }
+  ],
+  "matched_pairs_pct": 99.75425715495068,
+  "analyzed_files_pct": 99.95760859485739
+}

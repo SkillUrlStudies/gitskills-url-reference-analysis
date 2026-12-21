@@ -1,0 +1,290 @@
+{
+  "stages": {
+    "prepare": {
+      "started_utc": "2026-12-14T21:51:29.464040+00:00",
+      "python": "3.13.14",
+      "duckdb": "2.0.0",
+      "population": {
+        "parser": "current",
+        "levels": [
+          3,
+          4,
+          5
+        ],
+        "repositories": [],
+        "sample_repos": null,
+        "seed": 2027,
+        "min_depth": 0,
+        "max_depth": null,
+        "categories": []
+      },
+      "settings": {
+        "threads": 12,
+        "workers": 24,
+        "memory": "16GB",
+        "sample_per_stratum": 3
+      },
+      "code_sha256": {
+        "__init__.py": "99654411c7b09a19b4dd7536f163f81a7ba68f06a41a7cf5ab8f205c7153e6b5",
+        "aggregate.py": "21a1ed99757cad701069d7b5d3818c183dcefcde179f1ec5f379fed5961e44e1",
+        "audit.py": "5ba486c8a1b9a0bdfe8f74d1c2a58da12db08b0d29b873b32e06a40544b8769d",
+        "common.py": "3729d7e8f522194c422d6237ea18b41721823a50dcdad403c0f0f899ccfd5a57",
+        "contexts.py": "a0798e12086377e6e26462c5127203cc389d47a08dcf2250c988ab45186bba82",
+        "dataset.py": "d46b5f389c735e5480f4b81332324a0d34fcf7cdb81d55de2880522640caa6f0",
+        "demo.py": "62531bbbe418e587cbb854b321a399b663de3b0cbca546a4dd689aa6a1816d83",
+        "extras.py": "79909726b41867317db8e58ddaa2327a023227a11cee61beb32781ee2d75c1ed",
+        "graph.py": "cc894e5cb688621a9ca3690beda07cfda9930d3be5588da69abf39aec8a76a8f",
+        "index.py": "67cb76540e0cc99a31a1c9db55330fd541944bf66ca5c65312b84ddcdf666504",
+        "ledger.py": "88e695ed5c619a248af48fbe3dd611b0def9f6612aa26a512088d05d8a76fb76",
+        "metrics.py": "e9c68591d12be91e9a6d669a5d7e4ec8d032853f278cebe5f17444cb6b6978cd",
+        "passages.py": "614deac337a284994dc117aab06791b926e27d142166ab12c03d2009a43c81eb",
+        "pdf.py": "d92c7fe9ae2bc6b91356448cfc1bbe09ceb23df70b7f42106784560117e2547d",
+        "report.py": "cba35f80dd6fc191d4a93f3a2ab9dddf04966eab652918deede1c879ee230828",
+        "sources.py": "51a990d070f0c116b09cfe45317a9bb9e53ca29b2c244c8f0dcd89f3d2e1596c",
+        "statistics.py": "388777ee747b484873048831cf96d850c167733eef625e03c6681f8837eebd36",
+        "url_extractor.py": "857aab71d65ed1cc24f0b1c97db3787e5ea702de0517003042fd302e7f24c5ce",
+        "usage.py": "4d67616b50979f49442469ba1bcf7c9f18a0e368dbc348c877423192bd767634",
+        "validate.py": "ef0b90720b3d2fa965e58c634abacfd0f744f0c1d90b8bae40a531e453757bf7",
+        "workflow.py": "fb5c06dfee7b2f5cdd1e3f251f5ffc39cbd38d28a2bba8f0fbcfb5239c113141",
+        "run_pipeline.py": "2bfae60140a0658d7e355d7808b955c7eb26347c41b63e4dd41323894657846c"
+      },
+      "mode": "full",
+      "status": "completed",
+      "dependencies": {},
+      "artifacts": {
+        "inputs.json": {
+          "bytes": 12604,
+          "sha256": "83d26f90c471216717ec4185d258f7bb297a05e5500cb1dac4d20ab8751fa662"
+        },
+        "dataset.json": {
+          "bytes": 448,
+          "sha256": "b579b43fc3ac305c8d4e872cd53b3be4a4f79d3f610a4501dd57af869021d42d"
+        }
+      },
+      "checks": {
+        "snapshot_equal": true
+      },
+      "finished_utc": "2026-12-14T21:52:08.654488+00:00",
+      "elapsed_s": 39.189
+    },
+    "index": {
+      "started_utc": "2026-12-14T21:52:08.659016+00:00",
+      "python": "3.13.14",
+      "duckdb": "2.0.0",
+      "population": {
+        "parser": "current",
+        "levels": [
+          3,
+          4,
+          5
+        ],
+        "repositories": [],
+        "sample_repos": null,
+        "seed": 2027,
+        "min_depth": 0,
+        "max_depth": null,
+        "categories": []
+      },
+      "settings": {
+        "threads": 12,
+        "workers": 24,
+        "memory": "16GB",
+        "sample_per_stratum": 3
+      },
+      "code_sha256": {
+        "__init__.py": "99654411c7b09a19b4dd7536f163f81a7ba68f06a41a7cf5ab8f205c7153e6b5",
+        "aggregate.py": "21a1ed99757cad701069d7b5d3818c183dcefcde179f1ec5f379fed5961e44e1",
+        "audit.py": "5ba486c8a1b9a0bdfe8f74d1c2a58da12db08b0d29b873b32e06a40544b8769d",
+        "common.py": "3729d7e8f522194c422d6237ea18b41721823a50dcdad403c0f0f899ccfd5a57",
+        "contexts.py": "a0798e12086377e6e26462c5127203cc389d47a08dcf2250c988ab45186bba82",
+        "dataset.py": "d46b5f389c735e5480f4b81332324a0d34fcf7cdb81d55de2880522640caa6f0",
+        "demo.py": "62531bbbe418e587cbb854b321a399b663de3b0cbca546a4dd689aa6a1816d83",
+        "extras.py": "79909726b41867317db8e58ddaa2327a023227a11cee61beb32781ee2d75c1ed",
+        "graph.py": "cc894e5cb688621a9ca3690beda07cfda9930d3be5588da69abf39aec8a76a8f",
+        "index.py": "67cb76540e0cc99a31a1c9db55330fd541944bf66ca5c65312b84ddcdf666504",
+        "ledger.py": "88e695ed5c619a248af48fbe3dd611b0def9f6612aa26a512088d05d8a76fb76",
+        "metrics.py": "e9c68591d12be91e9a6d669a5d7e4ec8d032853f278cebe5f17444cb6b6978cd",
+        "passages.py": "614deac337a284994dc117aab06791b926e27d142166ab12c03d2009a43c81eb",
+        "pdf.py": "d92c7fe9ae2bc6b91356448cfc1bbe09ceb23df70b7f42106784560117e2547d",
+        "report.py": "cba35f80dd6fc191d4a93f3a2ab9dddf04966eab652918deede1c879ee230828",
+        "sources.py": "51a990d070f0c116b09cfe45317a9bb9e53ca29b2c244c8f0dcd89f3d2e1596c",
+        "statistics.py": "388777ee747b484873048831cf96d850c167733eef625e03c6681f8837eebd36",
+        "url_extractor.py": "857aab71d65ed1cc24f0b1c97db3787e5ea702de0517003042fd302e7f24c5ce",
+        "usage.py": "4d67616b50979f49442469ba1bcf7c9f18a0e368dbc348c877423192bd767634",
+        "validate.py": "ef0b90720b3d2fa965e58c634abacfd0f744f0c1d90b8bae40a531e453757bf7",
+        "workflow.py": "fb5c06dfee7b2f5cdd1e3f251f5ffc39cbd38d28a2bba8f0fbcfb5239c113141",
+        "run_pipeline.py": "2bfae60140a0658d7e355d7808b955c7eb26347c41b63e4dd41323894657846c"
+      },
+      "mode": "full",
+      "status": "completed",
+      "dependencies": {
+        "prepare": "2026-12-14T21:51:29.464040+00:00"
+      },
+      "artifacts": {
+        "chains.parquet": {
+          "bytes": 77922259,
+          "sha256": "1fac3b021a1c59e84534883b9cfd6d9554b932c508e8be97d4897f1cceb40b9e"
+        },
+        "graph.json": {
+          "bytes": 71,
+          "sha256": "3f55e4e4a3317519ad9ab2a10b302d3d64ff49d40fe07b14c772e5ee7b600426"
+        }
+      },
+      "checks": {
+        "packages": 1877917,
+        "root_collisions": 43,
+        "pairs": 4081497
+      },
+      "finished_utc": "2026-12-14T21:54:56.549828+00:00",
+      "elapsed_s": 167.888
+    },
+    "labels": {
+      "started_utc": "2026-12-14T21:54:56.744339+00:00",
+      "python": "3.13.14",
+      "duckdb": "2.0.0",
+      "population": {
+        "parser": "current",
+        "levels": [
+          3,
+          4,
+          5
+        ],
+        "repositories": [],
+        "sample_repos": null,
+        "seed": 2027,
+        "min_depth": 0,
+        "max_depth": null,
+        "categories": []
+      },
+      "settings": {
+        "threads": 12,
+        "workers": 24,
+        "memory": "16GB",
+        "sample_per_stratum": 3
+      },
+      "code_sha256": {
+        "__init__.py": "99654411c7b09a19b4dd7536f163f81a7ba68f06a41a7cf5ab8f205c7153e6b5",
+        "aggregate.py": "21a1ed99757cad701069d7b5d3818c183dcefcde179f1ec5f379fed5961e44e1",
+        "audit.py": "5ba486c8a1b9a0bdfe8f74d1c2a58da12db08b0d29b873b32e06a40544b8769d",
+        "common.py": "3729d7e8f522194c422d6237ea18b41721823a50dcdad403c0f0f899ccfd5a57",
+        "contexts.py": "a0798e12086377e6e26462c5127203cc389d47a08dcf2250c988ab45186bba82",
+        "dataset.py": "d46b5f389c735e5480f4b81332324a0d34fcf7cdb81d55de2880522640caa6f0",
+        "demo.py": "62531bbbe418e587cbb854b321a399b663de3b0cbca546a4dd689aa6a1816d83",
+        "extras.py": "79909726b41867317db8e58ddaa2327a023227a11cee61beb32781ee2d75c1ed",
+        "graph.py": "cc894e5cb688621a9ca3690beda07cfda9930d3be5588da69abf39aec8a76a8f",
+        "index.py": "67cb76540e0cc99a31a1c9db55330fd541944bf66ca5c65312b84ddcdf666504",
+        "ledger.py": "88e695ed5c619a248af48fbe3dd611b0def9f6612aa26a512088d05d8a76fb76",
+        "metrics.py": "e9c68591d12be91e9a6d669a5d7e4ec8d032853f278cebe5f17444cb6b6978cd",
+        "passages.py": "614deac337a284994dc117aab06791b926e27d142166ab12c03d2009a43c81eb",
+        "pdf.py": "d92c7fe9ae2bc6b91356448cfc1bbe09ceb23df70b7f42106784560117e2547d",
+        "report.py": "cba35f80dd6fc191d4a93f3a2ab9dddf04966eab652918deede1c879ee230828",
+        "sources.py": "51a990d070f0c116b09cfe45317a9bb9e53ca29b2c244c8f0dcd89f3d2e1596c",
+        "statistics.py": "388777ee747b484873048831cf96d850c167733eef625e03c6681f8837eebd36",
+        "url_extractor.py": "857aab71d65ed1cc24f0b1c97db3787e5ea702de0517003042fd302e7f24c5ce",
+        "usage.py": "4d67616b50979f49442469ba1bcf7c9f18a0e368dbc348c877423192bd767634",
+        "validate.py": "ef0b90720b3d2fa965e58c634abacfd0f744f0c1d90b8bae40a531e453757bf7",
+        "workflow.py": "fb5c06dfee7b2f5cdd1e3f251f5ffc39cbd38d28a2bba8f0fbcfb5239c113141",
+        "run_pipeline.py": "2bfae60140a0658d7e355d7808b955c7eb26347c41b63e4dd41323894657846c"
+      },
+      "mode": "full",
+      "status": "completed",
+      "dependencies": {
+        "index": "2026-12-14T21:52:08.659016+00:00"
+      },
+      "artifacts": {
+        "labels.json": {
+          "bytes": 1414,
+          "sha256": "7b676ab75530ba456c51df7b10f3945cd6b5db3d964c5ed1bfa1523caebe304e"
+        }
+      },
+      "checks": {
+        "indexed_pairs": 4081497,
+        "missing_pairs": 26513,
+        "reference_equal": true,
+        "selected_pairs": 1220342,
+        "index_comparison": {
+          "archived_only": 33658,
+          "rebuilt_only": 30991
+        }
+      },
+      "finished_utc": "2026-12-14T21:55:02.054207+00:00",
+      "elapsed_s": 5.308
+    },
+    "stats": {
+      "started_utc": "2026-12-14T21:56:08.478609+00:00",
+      "python": "3.13.14",
+      "duckdb": "2.0.0",
+      "population": {
+        "parser": "current",
+        "levels": [
+          3,
+          4,
+          5
+        ],
+        "repositories": [],
+        "sample_repos": null,
+        "seed": 2027,
+        "min_depth": 0,
+        "max_depth": null,
+        "categories": []
+      },
+      "settings": {
+        "threads": 12,
+        "workers": 24,
+        "memory": "16GB",
+        "sample_per_stratum": 3
+      },
+      "code_sha256": {
+        "__init__.py": "99654411c7b09a19b4dd7536f163f81a7ba68f06a41a7cf5ab8f205c7153e6b5",
+        "aggregate.py": "21a1ed99757cad701069d7b5d3818c183dcefcde179f1ec5f379fed5961e44e1",
+        "audit.py": "5ba486c8a1b9a0bdfe8f74d1c2a58da12db08b0d29b873b32e06a40544b8769d",
+        "common.py": "3729d7e8f522194c422d6237ea18b41721823a50dcdad403c0f0f899ccfd5a57",
+        "contexts.py": "a0798e12086377e6e26462c5127203cc389d47a08dcf2250c988ab45186bba82",
+        "dataset.py": "d46b5f389c735e5480f4b81332324a0d34fcf7cdb81d55de2880522640caa6f0",
+        "demo.py": "62531bbbe418e587cbb854b321a399b663de3b0cbca546a4dd689aa6a1816d83",
+        "extras.py": "79909726b41867317db8e58ddaa2327a023227a11cee61beb32781ee2d75c1ed",
+        "graph.py": "cc894e5cb688621a9ca3690beda07cfda9930d3be5588da69abf39aec8a76a8f",
+        "index.py": "67cb76540e0cc99a31a1c9db55330fd541944bf66ca5c65312b84ddcdf666504",
+        "ledger.py": "88e695ed5c619a248af48fbe3dd611b0def9f6612aa26a512088d05d8a76fb76",
+        "metrics.py": "e9c68591d12be91e9a6d669a5d7e4ec8d032853f278cebe5f17444cb6b6978cd",
+        "passages.py": "614deac337a284994dc117aab06791b926e27d142166ab12c03d2009a43c81eb",
+        "pdf.py": "d92c7fe9ae2bc6b91356448cfc1bbe09ceb23df70b7f42106784560117e2547d",
+        "report.py": "cba35f80dd6fc191d4a93f3a2ab9dddf04966eab652918deede1c879ee230828",
+        "sources.py": "51a990d070f0c116b09cfe45317a9bb9e53ca29b2c244c8f0dcd89f3d2e1596c",
+        "statistics.py": "388777ee747b484873048831cf96d850c167733eef625e03c6681f8837eebd36",
+        "url_extractor.py": "857aab71d65ed1cc24f0b1c97db3787e5ea702de0517003042fd302e7f24c5ce",
+        "usage.py": "4d67616b50979f49442469ba1bcf7c9f18a0e368dbc348c877423192bd767634",
+        "validate.py": "ef0b90720b3d2fa965e58c634abacfd0f744f0c1d90b8bae40a531e453757bf7",
+        "workflow.py": "fb5c06dfee7b2f5cdd1e3f251f5ffc39cbd38d28a2bba8f0fbcfb5239c113141",
+        "run_pipeline.py": "2bfae60140a0658d7e355d7808b955c7eb26347c41b63e4dd41323894657846c"
+      },
+      "mode": "full",
+      "status": "completed",
+      "dependencies": {
+        "labels": "2026-12-14T21:54:56.744339+00:00"
+      },
+      "artifacts": {
+        "index.json": {
+          "bytes": 7018,
+          "sha256": "c83f9863a30875dd30b0e03c7e30b299b7aa6bdc5ab0a21468ff1ca94e8d715c"
+        }
+      },
+      "checks": {
+        "file_urls": 4081497,
+        "urls": 1187014,
+        "files": 943507,
+        "repositories": 122533,
+        "l3_urls": 256128,
+        "l4_urls": 171808,
+        "l5_urls": 274,
+        "unclassified_file_urls": 26513,
+        "file_urls_pct": 100.0,
+        "urls_pct": 100.0,
+        "files_pct": 17.60421721894241,
+        "repositories_pct": 50.48389688402543
+      },
+      "finished_utc": "2026-12-14T21:57:21.199299+00:00",
+      "elapsed_s": 72.719
+    }
+  }
+}

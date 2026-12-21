@@ -1,0 +1,29 @@
+{
+  "source": {
+    "bytes": 869,
+    "sha256": "b1683068f67307f984540d9c49307029ab1ebee1ab2be2789656ea98fe14798d"
+  },
+  "schema": {
+    "repo": "VARCHAR",
+    "url": "VARCHAR",
+    "level": "INTEGER"
+  },
+  "reference_equal": false,
+  "label_rows": 12,
+  "label_keys": 12,
+  "duplicate_keys": 0,
+  "conflicting_keys": 0,
+  "invalid_labels": 0,
+  "index_repo_urls": 12,
+  "unused_label_keys": 0,
+  "missing_label_keys": 0,
+  "missing_pairs": 0,
+  "indexed_pairs": 13,
+  "left_join_pairs": 13,
+  "multi_level_urls": 1,
+  "multi_level_urls_345": 1,
+  "duplicate_pairs": 0,
+  "invalid_chains": 0,
+  "multiple_file_depths": 0,
+  "selected_pairs": 12
+}

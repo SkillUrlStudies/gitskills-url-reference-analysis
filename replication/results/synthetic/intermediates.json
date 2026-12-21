@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "population": {
+    "parser": "historical",
+    "levels": [
+      3,
+      4,
+      5
+    ],
+    "repositories": [],
+    "sample_repos": null,
+    "seed": 2027,
+    "min_depth": 0,
+    "max_depth": null,
+    "categories": []
+  },
+  "files": {
+    "inputs.json": {
+      "bytes": 466,
+      "sha256": "b62f1a9f6e0fad989bb85f6bdb2a75459ac3670b553d060d5db0107759a83a2c"
+    },
+    "dataset.json": {
+      "bytes": 380,
+      "sha256": "3273e6fe1a237a461a4c423e4dabe53b3b394bfbccbda6cf6d46ba4feebfc40f"
+    },
+    "labels.json": {
+      "bytes": 649,
+      "sha256": "fbb945077e7aaf5f5a39236bbfe1e061f9d9f387e4b885bf14fc7b863153fc56"
+    },
+    "index.json": {
+      "bytes": 3899,
+      "sha256": "ff8077ba53c6ab8316492f3b0d5175ecca01826557664326d5332cc5d41bc705"
+    },
+    "context.json": {
+      "bytes": 4179,
+      "sha256": "7136d564645207d7dcbc81450c2e73549103ebbc138817e79ad55751f80816bd"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "unit": "distinct (repo, url) pairs; urls, hosts and repositories are distinct within each level",
+  "source": {
+    "file": "url_rings.parquet",
+    "bytes": 97997666,
+    "sha256": "caea56e62cc55d8e45fb8282b35c67214b307ab681091d08f69e41b93713b9bf"
+  },
+  "pairs": 2933984,
+  "urls": 1193947,
+  "hosts": 158502,
+  "repositories": 122529,
+  "urls_with_multiple_levels": 6522,
+  "by_level": {
+    "0": {
+      "pairs": 401495,
+      "urls": 126351,
+      "hosts": 19430,
+      "repositories": 57107
+    },
+    "1": {
+      "pairs": 56688,
+      "urls": 53834,
+      "hosts": 1355,
+      "repositories": 20510
+    },
+    "2": {
+      "pairs": 1632664,
+      "urls": 587452,
+      "hosts": 67379,
+      "repositories": 76101
+    },
+    "3": {
+      "pairs": 553093,
+      "urls": 259291,
+      "hosts": 10893,
+      "repositories": 58357
+    },
+    "4": {
+      "pairs": 289313,
+      "urls": 173266,
+      "hosts": 59545,
+      "repositories": 33796
+    },
+    "5": {
+      "pairs": 731,
+      "urls": 275,
+      "hosts": 61,
+      "repositories": 181
+    }
+  },
+  "level5": {
+    "by_threat_category": {
+      "blocked by 2 DNS resolvers": {
+        "urls": 218,
+        "hosts": 31,
+        "repositories": 152
+      },
+      "phishing / social engineering": {
+        "urls": 50,
+        "hosts": 25,
+        "repositories": 24
+      },
+      "unwanted software": {
+        "urls": 3,
+        "hosts": 3,
+        "repositories": 22
+      },
+      "malware": {
+        "urls": 2,
+        "hosts": 1,
+        "repositories": 1
+      },
+      "phishing (PhishTank/OpenPhish)": {
+        "urls": 2,
+        "hosts": 1,
+        "repositories": 7
+      }
+    },
+    "by_origin": {
+      "wild": {
+        "urls": 227,
+        "hosts": 33,
+        "repositories": 161
+      },
+      "security_tooling": {
+        "urls": 39,
+        "hosts": 20,
+        "repositories": 34
+      },
+      "benchmark": {
+        "urls": 9,
+        "hosts": 8,
+        "repositories": 1
+      }
+    },
+    "by_flag_source": {
+      "dns_cloudflare:host;dns_quad9:host;hagezi_tif:host": {
+        "urls": 212,
+        "hosts": 28,
+        "repositories": 148
+      },
+      "gsb_v4_lookup:url": {
+        "urls": 50,
+        "hosts": 25,
+        "repositories": 43
+      },
+      "dns_cloudflare:host;dns_quad9:host;threatview:host;hagezi_tif:host": {
+        "urls": 3,
+        "hosts": 1,
+        "repositories": 4
+      },
+      "dns_cloudflare:host;dns_quad9:host": {
+        "urls": 2,
+        "hosts": 1,
+        "repositories": 1
+      },
+      "gsb_v4_lookup:url;dns_cloudflare:host;dns_quad9:host;threatview:etld1;hagezi_tif:host": {
+        "urls": 2,
+        "hosts": 1,
+        "repositories": 1
+      },
+      "phishtank_openphish:url": {
+        "urls": 2,
+        "hosts": 1,
+        "repositories": 7
+      },
+      "dns_cloudflare:host;dns_quad9:host;cert_pl:host;hagezi_tif:host": {
+        "urls": 1,
+        "hosts": 1,
+        "repositories": 2
+      },
+      "gsb_v4_lookup:url;dns_cloudflare:host": {
+        "urls": 1,
+        "hosts": 1,
+        "repositories": 1
+      },
+      "gsb_v4_lookup:url;threatview:etld1": {
+        "urls": 1,
+        "hosts": 1,
+        "repositories": 1
+      },
+      "gsb_v4_lookup:url;threatview:host;hagezi_tif:host": {
+        "urls": 1,
+        "hosts": 1,
+        "repositories": 1
+      }
+    }
+  }
+}

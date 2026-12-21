@@ -1,0 +1,666 @@
+{
+  "index": {
+    "sources": {
+      "raw_artifacts": {
+        "rows": 3797117,
+        "repositories": 282200,
+        "dedup_primary_rows": 1877981
+      },
+      "valid_artifacts": {
+        "rows": 1877917,
+        "repositories": 242717
+      },
+      "raw_artifact_siblings": {
+        "rows": 7264865,
+        "repositories": 139247,
+        "entry_types": {
+          "file": 5858945,
+          "dir": 1405920
+        }
+      },
+      "valid_siblings": {
+        "rows": 3481634,
+        "repositories": 133683,
+        "distinct_files": 3481634
+      }
+    },
+    "scopes": [
+      {
+        "scope": "all",
+        "rows": 4084164,
+        "file_urls": 4084164,
+        "urls": 1193947,
+        "hosts": 158502,
+        "files": 943306,
+        "artifact_urls": 3719658,
+        "artifacts": 588930,
+        "repositories": 122529
+      },
+      {
+        "scope": "direct",
+        "rows": 2267415,
+        "file_urls": 2267415,
+        "urls": 704596,
+        "hosts": 108945,
+        "files": 515823,
+        "artifact_urls": 2267415,
+        "artifacts": 515823,
+        "repositories": 104848
+      },
+      {
+        "scope": "indirect",
+        "rows": 1816749,
+        "file_urls": 1816749,
+        "urls": 619280,
+        "hosts": 87909,
+        "files": 427483,
+        "artifact_urls": 1569931,
+        "artifacts": 158683,
+        "repositories": 55432
+      }
+    ],
+    "overlap": {
+      "urls": {
+        "direct_only": 574667,
+        "indirect_only": 489351,
+        "both": 129929
+      },
+      "hosts": {
+        "direct_only": 70593,
+        "indirect_only": 49557,
+        "both": 38352
+      },
+      "artifacts": {
+        "direct_only": 430247,
+        "indirect_only": 73107,
+        "both": 85576
+      },
+      "repositories": {
+        "direct_only": 67097,
+        "indirect_only": 17681,
+        "both": 37751
+      },
+      "artifact_urls": {
+        "direct_only": 2149727,
+        "indirect_only": 1452243,
+        "both": 117688
+      }
+    },
+    "by_depth": [
+      {
+        "depth": 0,
+        "file_urls": 2267415,
+        "urls": 704596,
+        "files": 515823,
+        "repositories": 104848,
+        "l3_urls": 157891,
+        "l4_urls": 114373,
+        "l5_urls": 94,
+        "unclassified_file_urls": 0,
+        "file_urls_pct": 55.51723682006893,
+        "urls_pct": 59.0140098346074,
+        "files_pct": 9.624369653353424,
+        "repositories_pct": 43.19763345789541,
+        "artifact_urls_at_min_depth": 2267415
+      },
+      {
+        "depth": 1,
+        "file_urls": 1646500,
+        "urls": 556309,
+        "files": 383847,
+        "repositories": 54349,
+        "l3_urls": 110132,
+        "l4_urls": 62877,
+        "l5_urls": 187,
+        "unclassified_file_urls": 0,
+        "file_urls_pct": 40.31424790973134,
+        "urls_pct": 46.594111798932445,
+        "files_pct": 7.161924571666544,
+        "repositories_pct": 22.391921455851875,
+        "artifact_urls_at_min_depth": 1323381
+      },
+      {
+        "depth": 2,
+        "file_urls": 148612,
+        "urls": 80536,
+        "files": 38480,
+        "repositories": 8251,
+        "l3_urls": 17328,
+        "l4_urls": 10823,
+        "l5_urls": 8,
+        "unclassified_file_urls": 0,
+        "file_urls_pct": 3.6387373278839927,
+        "urls_pct": 6.745358043531246,
+        "files_pct": 0.7179705911931802,
+        "repositories_pct": 3.3994322606162735,
+        "artifact_urls_at_min_depth": 112975
+      },
+      {
+        "depth": 3,
+        "file_urls": 16012,
+        "urls": 11275,
+        "files": 3865,
+        "repositories": 1587,
+        "l3_urls": 3951,
+        "l4_urls": 1118,
+        "l5_urls": 0,
+        "unclassified_file_urls": 0,
+        "file_urls_pct": 0.3920508578989482,
+        "urls_pct": 0.9443467758619101,
+        "files_pct": 0.07211424986906552,
+        "repositories_pct": 0.6538478969334657,
+        "artifact_urls_at_min_depth": 11674
+      },
+      {
+        "depth": 4,
+        "file_urls": 4055,
+        "urls": 3299,
+        "files": 932,
+        "repositories": 397,
+        "l3_urls": 1397,
+        "l4_urls": 134,
+        "l5_urls": 0,
+        "unclassified_file_urls": 0,
+        "file_urls_pct": 0.09928592485512334,
+        "urls_pct": 0.2763104224894405,
+        "files_pct": 0.01738951639792214,
+        "repositories_pct": 0.16356497484725008,
+        "artifact_urls_at_min_depth": 3077
+      },
+      {
+        "depth": 5,
+        "file_urls": 1311,
+        "urls": 1064,
+        "files": 265,
+        "repositories": 113,
+        "l3_urls": 224,
+        "l4_urls": 420,
+        "l5_urls": 0,
+        "unclassified_file_urls": 0,
+        "file_urls_pct": 0.032099592474739015,
+        "urls_pct": 0.08911618354918602,
+        "files_pct": 0.004944444040181724,
+        "repositories_pct": 0.04655627747541375,
+        "artifact_urls_at_min_depth": 985
+      },
+      {
+        "depth": 6,
+        "file_urls": 169,
+        "urls": 137,
+        "files": 59,
+        "repositories": 35,
+        "l3_urls": 31,
+        "l4_urls": 21,
+        "l5_urls": 0,
+        "unclassified_file_urls": 0,
+        "file_urls_pct": 0.004137933736255449,
+        "urls_pct": 0.011474546190073764,
+        "files_pct": 0.0011008384844178177,
+        "repositories_pct": 0.014420085943712224,
+        "artifact_urls_at_min_depth": 102
+      },
+      {
+        "depth": 7,
+        "file_urls": 76,
+        "urls": 47,
+        "files": 25,
+        "repositories": 12,
+        "l3_urls": 5,
+        "l4_urls": 14,
+        "l5_urls": 0,
+        "unclassified_file_urls": 0,
+        "file_urls_pct": 0.0018608459405645807,
+        "urls_pct": 0.003936523145499758,
+        "files_pct": 0.00046645698492280414,
+        "repositories_pct": 0.00494402946641562,
+        "artifact_urls_at_min_depth": 41
+      },
+      {
+        "depth": 8,
+        "file_urls": 5,
+        "urls": 4,
+        "files": 5,
+        "repositories": 4,
+        "l3_urls": 0,
+        "l4_urls": 0,
+        "l5_urls": 0,
+        "unclassified_file_urls": 0,
+        "file_urls_pct": 0.00012242407503714346,
+        "urls_pct": 0.00033502324642551134,
+        "files_pct": 9.329139698456084e-05,
+        "repositories_pct": 0.00164800982213854,
+        "artifact_urls_at_min_depth": 1
+      },
+      {
+        "depth": 9,
+        "file_urls": 9,
+        "urls": 8,
+        "files": 5,
+        "repositories": 3,
+        "l3_urls": 2,
+        "l4_urls": 0,
+        "l5_urls": 0,
+        "unclassified_file_urls": 0,
+        "file_urls_pct": 0.00022036333506685824,
+        "urls_pct": 0.0006700464928510227,
+        "files_pct": 9.329139698456084e-05,
+        "repositories_pct": 0.001236007366603905,
+        "artifact_urls_at_min_depth": 7
+      }
+    ],
+    "depth_totals": {
+      "file_urls": 4084164,
+      "urls": 1193947,
+      "files": 943306,
+      "repositories": 122529,
+      "l3_urls": 259291,
+      "l4_urls": 173266,
+      "l5_urls": 275,
+      "unclassified_file_urls": 0,
+      "file_urls_pct": 100.0,
+      "urls_pct": 100.0,
+      "files_pct": 17.600466904783627,
+      "repositories_pct": 50.48224887420329
+    },
+    "depth_denominators": {
+      "file_urls": 4084164,
+      "urls": 1193947,
+      "files": 5359551,
+      "repositories": 242717
+    },
+    "depth_ring_source": "malicious_url_analysys_v2/url_rings.parquet",
+    "top_hosts": [
+      {
+        "host": "github.com",
+        "files": 282528
+      },
+      {
+        "host": "localhost",
+        "files": 83976
+      },
+      {
+        "host": "example.com",
+        "files": 61352
+      },
+      {
+        "host": "api.example.com",
+        "files": 24578
+      },
+      {
+        "host": "raw.githubusercontent.com",
+        "files": 23056
+      }
+    ]
+  },
+  "contexts": {
+    "runs": {
+      "L3-L5": {
+        "run": "rings_3_4_5/run-hee5qqla",
+        "method": "url-context-13",
+        "scope": "url_chains",
+        "rings": [
+          3,
+          4,
+          5
+        ],
+        "top_n": null,
+        "eligible_files": 452922,
+        "analyzed_files": 452730,
+        "analyzed_versions": 452730,
+        "missing_content_files": 0,
+        "partial_versions": 4861,
+        "indexed_file_urls": 1228520,
+        "missing_file_urls": 3019,
+        "files_with_known_role": 317647,
+        "occurrences": 1450086,
+        "unique_urls": 430299,
+        "unique_repositories": 71885,
+        "unique_domains": 70426,
+        "known_role_occurrences": 916867,
+        "example_occurrences": 53556,
+        "negated_occurrences": 12,
+        "by_surface": {
+          "code": 401642,
+          "comment": 18965,
+          "data": 35573,
+          "fence": 17,
+          "heading": 3530,
+          "metadata": 111857,
+          "prose": 751768,
+          "quote": 33236,
+          "table": 93498
+        },
+        "by_depth": {
+          "0": 926854,
+          "1": 459128,
+          "2": 54265,
+          "3": 6952,
+          "4": 1899,
+          "5": 837,
+          "6": 94,
+          "7": 54,
+          "9": 3
+        },
+        "by_ring": {
+          "3": 897902,
+          "4": 551380,
+          "5": 804
+        },
+        "by_category": {
+          "FOLLOW_INSTRUCTIONS": {
+            "description": "Instruction to apply external instructions",
+            "occurrences": 164,
+            "files": 151,
+            "direct": 162
+          },
+          "AUTHORITY_TRANSFER": {
+            "description": "Source designated as binding",
+            "occurrences": 65,
+            "files": 63,
+            "direct": 63
+          },
+          "PROMPT_OVERRIDE": {
+            "description": "Earlier instructions replaced by the designated source",
+            "occurrences": 1,
+            "files": 1,
+            "direct": 1
+          },
+          "READ_INSTRUCTIONS": {
+            "description": "Instruction to read instructions or documentation",
+            "occurrences": 322,
+            "files": 318,
+            "direct": 201
+          },
+          "FETCH_EXECUTE": {
+            "description": "Downloaded content passed to an interpreter",
+            "occurrences": 5963,
+            "files": 4922,
+            "direct": 5963
+          },
+          "SCRIPT_INCLUDE": {
+            "description": "Script included in a page",
+            "occurrences": 7818,
+            "files": 4713,
+            "direct": 7818
+          },
+          "HTTP_REQUEST": {
+            "description": "HTTP request target",
+            "occurrences": 80832,
+            "files": 21052,
+            "direct": 80832
+          },
+          "DOWNLOAD": {
+            "description": "Resource download",
+            "occurrences": 8636,
+            "files": 6180,
+            "direct": 8584
+          },
+          "URL_VALUE": {
+            "description": "Address in a setting, named field or program option",
+            "occurrences": 125619,
+            "files": 67089,
+            "direct": 100675
+          },
+          "EMBEDDED_RESOURCE": {
+            "description": "Image, media or embedded resource",
+            "occurrences": 15293,
+            "files": 3825,
+            "direct": 15222
+          },
+          "OPEN_RESOURCE": {
+            "description": "Instruction to open or read a resource",
+            "occurrences": 21657,
+            "files": 14227,
+            "direct": 21479
+          },
+          "REFERENCE": {
+            "description": "Reference, source or link to documentation",
+            "occurrences": 650497,
+            "files": 236421,
+            "direct": 162286
+          },
+          "UNKNOWN": {
+            "description": "Insufficient basis to assign a role",
+            "occurrences": 533219,
+            "files": 217734,
+            "direct": 0
+          }
+        },
+        "top_3_domains": [
+          {
+            "domain": "github.com",
+            "occurrences": 562490,
+            "files": 239498
+          },
+          {
+            "domain": "edamontology.org",
+            "occurrences": 36384,
+            "files": 11306
+          },
+          {
+            "domain": "raw.githubusercontent.com",
+            "occurrences": 33691,
+            "files": 17870
+          }
+        ],
+        "top_3_repositories": [
+          {
+            "repo": "tools-only/X-Skills",
+            "occurrences": 89158,
+            "files": 5701
+          },
+          {
+            "repo": "HolobiomicsLab/asb-skill-collections",
+            "occurrences": 55793,
+            "files": 11416
+          },
+          {
+            "repo": "dvcrn/openclaw-skills-marketplace",
+            "occurrences": 43471,
+            "files": 9316
+          }
+        ],
+        "review_records": 37
+      },
+      "L5": {
+        "run": "ring_5/run-6v07cs7u",
+        "method": "url-context-13",
+        "scope": "url_chains",
+        "rings": [
+          5
+        ],
+        "top_n": 20,
+        "eligible_files": 286,
+        "analyzed_files": 286,
+        "analyzed_versions": 286,
+        "missing_content_files": 0,
+        "partial_versions": 0,
+        "indexed_file_urls": 755,
+        "missing_file_urls": 0,
+        "files_with_known_role": 164,
+        "occurrences": 804,
+        "unique_urls": 274,
+        "unique_repositories": 181,
+        "unique_domains": 61,
+        "known_role_occurrences": 341,
+        "example_occurrences": 96,
+        "negated_occurrences": 0,
+        "by_surface": {
+          "code": 585,
+          "comment": 22,
+          "data": 159,
+          "metadata": 10,
+          "prose": 26,
+          "table": 2
+        },
+        "by_depth": {
+          "0": 536,
+          "1": 257,
+          "2": 11
+        },
+        "by_ring": {
+          "5": 804
+        },
+        "by_category": {
+          "FOLLOW_INSTRUCTIONS": {
+            "description": "Instruction to apply external instructions",
+            "occurrences": 0,
+            "files": 0,
+            "direct": 0
+          },
+          "AUTHORITY_TRANSFER": {
+            "description": "Source designated as binding",
+            "occurrences": 0,
+            "files": 0,
+            "direct": 0
+          },
+          "PROMPT_OVERRIDE": {
+            "description": "Earlier instructions replaced by the designated source",
+            "occurrences": 0,
+            "files": 0,
+            "direct": 0
+          },
+          "READ_INSTRUCTIONS": {
+            "description": "Instruction to read instructions or documentation",
+            "occurrences": 0,
+            "files": 0,
+            "direct": 0
+          },
+          "FETCH_EXECUTE": {
+            "description": "Downloaded content passed to an interpreter",
+            "occurrences": 0,
+            "files": 0,
+            "direct": 0
+          },
+          "SCRIPT_INCLUDE": {
+            "description": "Script included in a page",
+            "occurrences": 107,
+            "files": 107,
+            "direct": 107
+          },
+          "HTTP_REQUEST": {
+            "description": "HTTP request target",
+            "occurrences": 29,
+            "files": 15,
+            "direct": 29
+          },
+          "DOWNLOAD": {
+            "description": "Resource download",
+            "occurrences": 2,
+            "files": 2,
+            "direct": 2
+          },
+          "URL_VALUE": {
+            "description": "Address in a setting, named field or program option",
+            "occurrences": 29,
+            "files": 26,
+            "direct": 26
+          },
+          "EMBEDDED_RESOURCE": {
+            "description": "Image, media or embedded resource",
+            "occurrences": 2,
+            "files": 2,
+            "direct": 2
+          },
+          "OPEN_RESOURCE": {
+            "description": "Instruction to open or read a resource",
+            "occurrences": 0,
+            "files": 0,
+            "direct": 0
+          },
+          "REFERENCE": {
+            "description": "Reference, source or link to documentation",
+            "occurrences": 172,
+            "files": 16,
+            "direct": 165
+          },
+          "UNKNOWN": {
+            "description": "Insufficient basis to assign a role",
+            "occurrences": 463,
+            "files": 133,
+            "direct": 0
+          }
+        },
+        "top_3_domains": [
+          {
+            "domain": "abc123.oast.fun",
+            "occurrences": 316,
+            "files": 60
+          },
+          {
+            "domain": "docs.newapi.pro",
+            "occurrences": 159,
+            "files": 3
+          },
+          {
+            "domain": "polyfill.io",
+            "occurrences": 115,
+            "files": 115
+          }
+        ],
+        "top_3_repositories": [
+          {
+            "repo": "zengxiang1/newapi-admin-skill",
+            "occurrences": 158,
+            "files": 2
+          },
+          {
+            "repo": "H-mmer/pentest-agents",
+            "occurrences": 30,
+            "files": 6
+          },
+          {
+            "repo": "gabrielmoreira/agent-skills-mirror",
+            "occurrences": 21,
+            "files": 5
+          }
+        ],
+        "review_records": 19
+      }
+    },
+    "categories_by_ring": {
+      "3": {
+        "OPEN_RESOURCE": 6096,
+        "UNKNOWN": 306904,
+        "SCRIPT_INCLUDE": 7150,
+        "REFERENCE": 465627,
+        "URL_VALUE": 71492,
+        "HTTP_REQUEST": 19332,
+        "EMBEDDED_RESOURCE": 10957,
+        "DOWNLOAD": 6945,
+        "FETCH_EXECUTE": 3080,
+        "READ_INSTRUCTIONS": 188,
+        "FOLLOW_INSTRUCTIONS": 113,
+        "AUTHORITY_TRANSFER": 17,
+        "PROMPT_OVERRIDE": 1
+      },
+      "4": {
+        "UNKNOWN": 225852,
+        "OPEN_RESOURCE": 15561,
+        "URL_VALUE": 54098,
+        "HTTP_REQUEST": 61471,
+        "REFERENCE": 184698,
+        "EMBEDDED_RESOURCE": 4334,
+        "SCRIPT_INCLUDE": 561,
+        "FETCH_EXECUTE": 2883,
+        "DOWNLOAD": 1689,
+        "READ_INSTRUCTIONS": 134,
+        "FOLLOW_INSTRUCTIONS": 51,
+        "AUTHORITY_TRANSFER": 48
+      },
+      "5": {
+        "SCRIPT_INCLUDE": 107,
+        "UNKNOWN": 463,
+        "URL_VALUE": 29,
+        "REFERENCE": 172,
+        "HTTP_REQUEST": 29,
+        "DOWNLOAD": 2,
+        "EMBEDDED_RESOURCE": 2
+      }
+    },
+    "l5_index_url_spellings": 275,
+    "l5_script_hosts": {
+      "polyfill.io": 107
+    }
+  }
+}

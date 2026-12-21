@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gitskills-urls"
+version = "0.2.0"
+description = "GitSkills URL & Reference-Chain Analysis - replication package"
+readme = "README.md"
+# replication/ needs tomllib and hashlib.file_digest (3.11+); the tested environment is CPython 3.13.
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=2.0,<3",   # all stages (replication/ was validated with duckdb 2.0.0)
+    "numpy",            # replication/ stats stage (DuckDB Python host function)
+    "pandas",           # notebooks 02 and 05c
+    "requests",         # notebook 02 (Tranco/PSL download), feeds/gsb_lookup, notebook 05c (GitHub live recheck)
+    "dnspython",        # feeds/dns_check
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab", "ipykernel", "nbconvert"]
+# crawler/: stage 2 (RapidFuzz), 3 (LLM client) and 4 (embeddings + clustering). Stage 1 runs in Docker.
+crawler = ["rapidfuzz", "sentence-transformers", "scikit-learn"]
+dev = ["pytest>=8,<10"]
+
+# Two importable packages: our glue (src/gitskills_urls) and Author A's self-contained
+# replication module (replication/gitskills_replication), kept in its own directory
+# because it resolves config/, reference/ and results/ relative to its parent.
+[tool.setuptools]
+packages = ["gitskills_urls", "gitskills_urls.feeds", "gitskills_replication"]
+
+[tool.setuptools.package-dir]
+gitskills_urls = "src/gitskills_urls"
+gitskills_replication = "replication/gitskills_replication"

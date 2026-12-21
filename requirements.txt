@@ -1,0 +1,6 @@
+# Environment of the replication package. Install with:
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# Installs both packages (gitskills_urls, gitskills_replication) in editable mode from
+# pyproject.toml together with the notebook and test extras. The crawler's steps 2-4 need
+# the heavier optional extra (PyTorch via sentence-transformers):  pip install -e .[crawler]
+-e .[notebooks,dev]

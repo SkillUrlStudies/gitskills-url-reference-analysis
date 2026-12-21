@@ -1,0 +1,9 @@
+{
+  "start_utc": "2026-12-14T21:25:21.939698+00:00",
+  "duration_s": 181.2,
+  "source": "author_a/aggregate.py (original functions, read-only work.duckdb and both archived runs)",
+  "threads": 8,
+  "memory_limit": "12GB",
+  "index_equal": true,
+  "contexts_equal": true
+}

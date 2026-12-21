@@ -1,0 +1,11 @@
+{
+  "finished_utc": "2026-12-14T21:59:46.500597+00:00",
+  "isolated_copy_without_v2_modules_or_private_sample": true,
+  "exit_codes": {
+    "report": 0,
+    "demo": 0,
+    "tests": 0
+  },
+  "report_equal": true,
+  "demo_tables_equal": true
+}

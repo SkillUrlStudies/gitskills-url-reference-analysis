@@ -1,0 +1,24 @@
+{
+  "raw_artifacts": {
+    "rows": 7,
+    "repositories": 5,
+    "dedup_primary_rows": 6
+  },
+  "raw_artifact_siblings": {
+    "rows": 8,
+    "repositories": 3,
+    "entry_types": {
+      "file": 7,
+      "dir": 1
+    }
+  },
+  "valid_artifacts": {
+    "rows": 3,
+    "repositories": 3
+  },
+  "valid_siblings": {
+    "rows": 5,
+    "repositories": 2,
+    "distinct_files": 5
+  }
+}

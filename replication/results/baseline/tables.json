@@ -1,0 +1,398 @@
+{
+  "T1": [
+    [
+      "Quantity",
+      "All of GitSkills",
+      "Analysed set"
+    ],
+    [
+      "Repositories containing skills",
+      "282,200",
+      "242,717"
+    ],
+    [
+      "SKILL.md files",
+      "3,797,117",
+      "1,877,917"
+    ],
+    [
+      "Files bundled with skills",
+      "5,858,945",
+      "3,481,634"
+    ]
+  ],
+  "T2": [
+    [
+      "Quantity",
+      "Result"
+    ],
+    [
+      "URL occurrences, i.e. file–URL pairs",
+      "4,084,164"
+    ],
+    [
+      "Of which in main SKILL.md files",
+      "2,267,415 (55.52%)"
+    ],
+    [
+      "Of which in bundled files",
+      "1,816,749 (44.48%)"
+    ],
+    [
+      "Distinct URLs",
+      "1,193,947"
+    ],
+    [
+      "Distinct hosts in these URLs",
+      "158,502"
+    ],
+    [
+      "Files containing a found URL",
+      "943,306 of 5,359,551 (17.60%)"
+    ],
+    [
+      "Repositories containing a found URL",
+      "122,529 of 242,717 (50.48%)"
+    ]
+  ],
+  "T3": [
+    [
+      "Depth",
+      "Distinct URLs",
+      "Files with URLs",
+      "L3",
+      "L4",
+      "L5",
+      "Repositories"
+    ],
+    [
+      "0",
+      "704,596 (59.01%)",
+      "515,823 (9.62%)",
+      "157,891",
+      "114,373",
+      "94",
+      "104,848 (43.20%)"
+    ],
+    [
+      "1",
+      "556,309 (46.59%)",
+      "383,847 (7.16%)",
+      "110,132",
+      "62,877",
+      "187",
+      "54,349 (22.39%)"
+    ],
+    [
+      "2",
+      "80,536 (6.75%)",
+      "38,480 (0.72%)",
+      "17,328",
+      "10,823",
+      "8",
+      "8,251 (3.40%)"
+    ],
+    [
+      "3",
+      "11,275 (0.94%)",
+      "3,865 (0.07%)",
+      "3,951",
+      "1,118",
+      "0",
+      "1,587 (0.65%)"
+    ],
+    [
+      "4",
+      "3,299 (0.28%)",
+      "932 (0.02%)",
+      "1,397",
+      "134",
+      "0",
+      "397 (0.16%)"
+    ],
+    [
+      "5",
+      "1,064 (0.09%)",
+      "265 (0.0049%)",
+      "224",
+      "420",
+      "0",
+      "113 (0.05%)"
+    ],
+    [
+      "6",
+      "137 (0.01%)",
+      "59 (0.0011%)",
+      "31",
+      "21",
+      "0",
+      "35 (0.01%)"
+    ],
+    [
+      "7",
+      "47 (0.0039%)",
+      "25 (0.0005%)",
+      "5",
+      "14",
+      "0",
+      "12 (0.0049%)"
+    ],
+    [
+      "8",
+      "4 (0.0003%)",
+      "5 (0.00009%)",
+      "0",
+      "0",
+      "0",
+      "4 (0.0016%)"
+    ],
+    [
+      "9",
+      "8 (0.0007%)",
+      "5 (0.00009%)",
+      "2",
+      "0",
+      "0",
+      "3 (0.0012%)"
+    ],
+    [
+      "Total",
+      "1,193,947 (100.00%)",
+      "943,306 (17.60%)",
+      "259,291",
+      "173,266",
+      "275",
+      "122,529 (50.48%)"
+    ]
+  ],
+  "T4": [
+    [
+      "Depth",
+      "Where the URL is located",
+      "File–URL pairs",
+      "Share"
+    ],
+    [
+      "0",
+      "In SKILL.md itself",
+      "2,267,415",
+      "55.52%"
+    ],
+    [
+      "1",
+      "In a file reached after 1 hop",
+      "1,646,500",
+      "40.31%"
+    ],
+    [
+      "2",
+      "In a file reached after 2 hops",
+      "148,612",
+      "3.64%"
+    ],
+    [
+      "3",
+      "In a file reached after 3 hops",
+      "16,012",
+      "0.39%"
+    ],
+    [
+      "4",
+      "In a file reached after 4 hops",
+      "4,055",
+      "0.10%"
+    ],
+    [
+      "5",
+      "In a file reached after 5 hops",
+      "1,311",
+      "0.03%"
+    ],
+    [
+      "6",
+      "In a file reached after 6 hops",
+      "169",
+      "0.0041%"
+    ],
+    [
+      "7",
+      "In a file reached after 7 hops",
+      "76",
+      "0.0019%"
+    ],
+    [
+      "8",
+      "In a file reached after 8 hops",
+      "5",
+      "0.0001%"
+    ],
+    [
+      "9",
+      "In a file reached after 9 hops",
+      "9",
+      "0.0002%"
+    ],
+    [
+      "Total",
+      "",
+      "4,084,164",
+      "100.00%"
+    ]
+  ],
+  "T5": [
+    [
+      "What the context analysis covered",
+      "Result for L3–L5"
+    ],
+    [
+      "Repositories",
+      "71,885 of 122,529 (58.67%)"
+    ],
+    [
+      "SKILL.md and bundled files, together",
+      "452,730 of 943,306 (47.99%)"
+    ],
+    [
+      "URL occurrences in the text",
+      "1,450,086"
+    ],
+    [
+      "Of which in main SKILL.md files",
+      "926,854 (63.92%)"
+    ],
+    [
+      "Of which in bundled files",
+      "523,232 (36.08%)"
+    ],
+    [
+      "Distinct URLs",
+      "430,299 of 1,193,947 (36.04%)"
+    ],
+    [
+      "Distinct hosts",
+      "70,426 of 158,502 (44.43%)"
+    ]
+  ],
+  "T6": [
+    [
+      "Role and its meaning",
+      "L3",
+      "L4",
+      "L5",
+      "Total",
+      "Share"
+    ],
+    [
+      "REFERENCE — reference or source",
+      "465,627",
+      "184,698",
+      "172",
+      "650,497",
+      "44.86%"
+    ],
+    [
+      "UNKNOWN — no recognised role",
+      "306,904",
+      "225,852",
+      "463",
+      "533,219",
+      "36.77%"
+    ],
+    [
+      "URL_VALUE — address as a configuration value",
+      "71,492",
+      "54,098",
+      "29",
+      "125,619",
+      "8.66%"
+    ],
+    [
+      "HTTP_REQUEST — HTTP request target",
+      "19,332",
+      "61,471",
+      "29",
+      "80,832",
+      "5.57%"
+    ],
+    [
+      "OPEN_RESOURCE — open a resource",
+      "6,096",
+      "15,561",
+      "0",
+      "21,657",
+      "1.49%"
+    ],
+    [
+      "EMBEDDED_RESOURCE — image or other embedded resource",
+      "10,957",
+      "4,334",
+      "2",
+      "15,293",
+      "1.05%"
+    ],
+    [
+      "DOWNLOAD — download a resource",
+      "6,945",
+      "1,689",
+      "2",
+      "8,636",
+      "0.60%"
+    ],
+    [
+      "SCRIPT_INCLUDE — script included in a page",
+      "7,150",
+      "561",
+      "107",
+      "7,818",
+      "0.54%"
+    ],
+    [
+      "FETCH_EXECUTE — fetch and pipe content to a shell",
+      "3,080",
+      "2,883",
+      "0",
+      "5,963",
+      "0.41%"
+    ],
+    [
+      "READ_INSTRUCTIONS — read instructions",
+      "188",
+      "134",
+      "0",
+      "322",
+      "0.02%"
+    ],
+    [
+      "FOLLOW_INSTRUCTIONS — apply external instructions",
+      "113",
+      "51",
+      "0",
+      "164",
+      "0.01%"
+    ],
+    [
+      "AUTHORITY_TRANSFER — treat the source as binding",
+      "17",
+      "48",
+      "0",
+      "65",
+      "0.0045%"
+    ],
+    [
+      "PROMPT_OVERRIDE — override earlier instructions",
+      "1",
+      "0",
+      "0",
+      "1",
+      "0.0001%"
+    ],
+    [
+      "Total",
+      "897,902",
+      "551,380",
+      "804",
+      "1,450,086",
+      "100.00%"
+    ]
+  ]
+}
